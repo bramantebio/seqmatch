@@ -1,0 +1,11332 @@
+[
+  {
+    "name": "AasI",
+    "sequence": "GACNNNNNNGTC",
+    "frequency": 2,
+    "locations": [
+      91,
+      908
+    ]
+  },
+  {
+    "name": "AatII",
+    "sequence": "GACGTC",
+    "frequency": 1,
+    "locations": [
+      2617
+    ]
+  },
+  {
+    "name": "Acc113I",
+    "sequence": "AGTACT",
+    "frequency": 1,
+    "locations": [
+      2177
+    ]
+  },
+  {
+    "name": "Acc16I",
+    "sequence": "TGCGCA",
+    "frequency": 2,
+    "locations": [
+      256,
+      1919
+    ]
+  },
+  {
+    "name": "Acc36I",
+    "sequence": "ACCTGC",
+    "frequency": 1,
+    "locations": [
+      433
+    ]
+  },
+  {
+    "name": "Acc65I",
+    "sequence": "GGTACC",
+    "frequency": 1,
+    "locations": [
+      408
+    ]
+  },
+  {
+    "name": "AccB1I",
+    "sequence": "GGYRCC",
+    "frequency": 4,
+    "locations": [
+      235,
+      408,
+      550,
+      1647
+    ]
+  },
+  {
+    "name": "AccB2I",
+    "sequence": "RGCGCY",
+    "frequency": 3,
+    "locations": [
+      235,
+      680,
+      1050
+    ]
+  },
+  {
+    "name": "AccBSI",
+    "sequence": "CCGCTC",
+    "frequency": 3,
+    "locations": [
+      496,
+      737,
+      2538
+    ]
+  },
+  {
+    "name": "AccEBI",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "AccI",
+    "sequence": "GTMKAC",
+    "frequency": 1,
+    "locations": [
+      429
+    ]
+  },
+  {
+    "name": "AccII",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "AceI",
+    "sequence": "GCWGC",
+    "frequency": 12,
+    "locations": [
+      41,
+      254,
+      327,
+      630,
+      711,
+      729,
+      1148,
+      1213,
+      1216,
+      1422,
+      1750,
+      2116
+    ]
+  },
+  {
+    "name": "AceIII",
+    "sequence": "CAGCTC",
+    "frequency": 3,
+    "locations": [
+      42,
+      746,
+      1986
+    ]
+  },
+  {
+    "name": "AciI",
+    "sequence": "CCGC",
+    "frequency": 34,
+    "locations": [
+      201,
+      227,
+      496,
+      599,
+      689,
+      851,
+      879,
+      1006,
+      1025,
+      1146,
+      1391,
+      1762,
+      1853,
+      2090,
+      2255,
+      2332,
+      2441,
+      2587,
+      75,
+      114,
+      124,
+      150,
+      188,
+      284,
+      655,
+      665,
+      732,
+      739,
+      760,
+      1256,
+      1400,
+      2044,
+      2211,
+      2540
+    ]
+  },
+  {
+    "name": "AclI",
+    "sequence": "AACGTT",
+    "frequency": 2,
+    "locations": [
+      1924,
+      2297
+    ]
+  },
+  {
+    "name": "AclWI",
+    "sequence": "GGATC",
+    "frequency": 10,
+    "locations": [
+      417,
+      1447,
+      1544,
+      2324,
+      418,
+      1373,
+      1459,
+      1557,
+      2021,
+      2342
+    ]
+  },
+  {
+    "name": "AcoI",
+    "sequence": "YGGCCR",
+    "frequency": 3,
+    "locations": [
+      388,
+      645,
+      2087
+    ]
+  },
+  {
+    "name": "AcsI",
+    "sequence": "RAATTY",
+    "frequency": 1,
+    "locations": [
+      396
+    ]
+  },
+  {
+    "name": "AcuI",
+    "sequence": "CTGAAG",
+    "frequency": 2,
+    "locations": [
+      1333,
+      2381
+    ]
+  },
+  {
+    "name": "AcyI",
+    "sequence": "GRCGYC",
+    "frequency": 3,
+    "locations": [
+      235,
+      2235,
+      2617
+    ]
+  },
+  {
+    "name": "AeuI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "Afa16RI",
+    "sequence": "CGATCG",
+    "frequency": 2,
+    "locations": [
+      276,
+      2066
+    ]
+  },
+  {
+    "name": "Afa22MI",
+    "sequence": "CGATCG",
+    "frequency": 2,
+    "locations": [
+      276,
+      2066
+    ]
+  },
+  {
+    "name": "AfaI",
+    "sequence": "GTAC",
+    "frequency": 3,
+    "locations": [
+      168,
+      409,
+      2178
+    ]
+  },
+  {
+    "name": "AfiI",
+    "sequence": "GCNNNNNNNGG",
+    "frequency": 35,
+    "locations": [
+      3,
+      41,
+      75,
+      96,
+      108,
+      114,
+      124,
+      259,
+      312,
+      655,
+      711,
+      732,
+      1153,
+      1216,
+      1238,
+      1393,
+      2405,
+      2419,
+      2443,
+      97,
+      227,
+      885,
+      965,
+      977,
+      1106,
+      1131,
+      1142,
+      1207,
+      1391,
+      1651,
+      1744,
+      2027,
+      2150,
+      2359,
+      2601
+    ]
+  },
+  {
+    "name": "AflI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "AflIII",
+    "sequence": "ACRYGT",
+    "frequency": 1,
+    "locations": [
+      806
+    ]
+  },
+  {
+    "name": "AglI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "AhaB8I",
+    "sequence": "GGTACC",
+    "frequency": 1,
+    "locations": [
+      408
+    ]
+  },
+  {
+    "name": "AhaI",
+    "sequence": "CCSGG",
+    "frequency": 7,
+    "locations": [
+      47,
+      82,
+      412,
+      413,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "AhaII",
+    "sequence": "GRCGYC",
+    "frequency": 3,
+    "locations": [
+      235,
+      2235,
+      2617
+    ]
+  },
+  {
+    "name": "AhaIII",
+    "sequence": "TTTAAA",
+    "frequency": 3,
+    "locations": [
+      1563,
+      1582,
+      2274
+    ]
+  },
+  {
+    "name": "AhdI",
+    "sequence": "GACNNNNNGTC",
+    "frequency": 1,
+    "locations": [
+      1694
+    ]
+  },
+  {
+    "name": "AhyI",
+    "sequence": "CCCGGG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "AjnI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "AjoI",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "AliAJI",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "AliI",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "AluBI",
+    "sequence": "AGCT",
+    "frequency": 16,
+    "locations": [
+      43,
+      62,
+      307,
+      403,
+      448,
+      470,
+      565,
+      629,
+      747,
+      973,
+      1063,
+      1109,
+      1366,
+      1887,
+      1987,
+      2050
+    ]
+  },
+  {
+    "name": "AluI",
+    "sequence": "AGCT",
+    "frequency": 16,
+    "locations": [
+      43,
+      62,
+      307,
+      403,
+      448,
+      470,
+      565,
+      629,
+      747,
+      973,
+      1063,
+      1109,
+      1366,
+      1887,
+      1987,
+      2050
+    ]
+  },
+  {
+    "name": "Alw21I",
+    "sequence": "GWGCWC",
+    "frequency": 5,
+    "locations": [
+      177,
+      402,
+      1120,
+      2281,
+      2366
+    ]
+  },
+  {
+    "name": "Alw26I",
+    "sequence": "GTCTC",
+    "frequency": 3,
+    "locations": [
+      2531,
+      51,
+      1766
+    ]
+  },
+  {
+    "name": "Alw44I",
+    "sequence": "GTGCAC",
+    "frequency": 3,
+    "locations": [
+      177,
+      1120,
+      2366
+    ]
+  },
+  {
+    "name": "AlwI",
+    "sequence": "GGATC",
+    "frequency": 10,
+    "locations": [
+      417,
+      1447,
+      1544,
+      2324,
+      418,
+      1373,
+      1459,
+      1557,
+      2021,
+      2342
+    ]
+  },
+  {
+    "name": "AlwNI",
+    "sequence": "CAGNNNCTG",
+    "frequency": 1,
+    "locations": [
+      1217
+    ]
+  },
+  {
+    "name": "AlwXI",
+    "sequence": "GCAGC",
+    "frequency": 12,
+    "locations": [
+      41,
+      1213,
+      1216,
+      1422,
+      2116,
+      254,
+      327,
+      630,
+      711,
+      729,
+      1148,
+      1750
+    ]
+  },
+  {
+    "name": "Ama87I",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "AocII",
+    "sequence": "GDGCHC",
+    "frequency": 5,
+    "locations": [
+      177,
+      402,
+      1120,
+      2281,
+      2366
+    ]
+  },
+  {
+    "name": "AorI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "AosI",
+    "sequence": "TGCGCA",
+    "frequency": 2,
+    "locations": [
+      256,
+      1919
+    ]
+  },
+  {
+    "name": "AosII",
+    "sequence": "GRCGYC",
+    "frequency": 3,
+    "locations": [
+      235,
+      2235,
+      2617
+    ]
+  },
+  {
+    "name": "ApaBI",
+    "sequence": "GCANNNNNTGC",
+    "frequency": 1,
+    "locations": [
+      179
+    ]
+  },
+  {
+    "name": "ApaCI",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "ApaLI",
+    "sequence": "GTGCAC",
+    "frequency": 3,
+    "locations": [
+      177,
+      1120,
+      2366
+    ]
+  },
+  {
+    "name": "ApaORI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "ApeKI",
+    "sequence": "GCWGC",
+    "frequency": 12,
+    "locations": [
+      41,
+      254,
+      327,
+      630,
+      711,
+      729,
+      1148,
+      1213,
+      1216,
+      1422,
+      1750,
+      2116
+    ]
+  },
+  {
+    "name": "ApiI",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "ApoI",
+    "sequence": "RAATTY",
+    "frequency": 1,
+    "locations": [
+      396
+    ]
+  },
+  {
+    "name": "ApyI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "AquI",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "AseI",
+    "sequence": "ATTAAT",
+    "frequency": 3,
+    "locations": [
+      576,
+      635,
+      1870
+    ]
+  },
+  {
+    "name": "AseII",
+    "sequence": "CCSGG",
+    "frequency": 7,
+    "locations": [
+      47,
+      82,
+      412,
+      413,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "AsiI",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "AsnI",
+    "sequence": "ATTAAT",
+    "frequency": 3,
+    "locations": [
+      576,
+      635,
+      1870
+    ]
+  },
+  {
+    "name": "Asp700I",
+    "sequence": "GAANNNNTTC",
+    "frequency": 1,
+    "locations": [
+      2294
+    ]
+  },
+  {
+    "name": "Asp713I",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "Asp718I",
+    "sequence": "GGTACC",
+    "frequency": 1,
+    "locations": [
+      408
+    ]
+  },
+  {
+    "name": "Asp745I",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "AspEI",
+    "sequence": "GACNNNNNGTC",
+    "frequency": 1,
+    "locations": [
+      1694
+    ]
+  },
+  {
+    "name": "AspHI",
+    "sequence": "GWGCWC",
+    "frequency": 5,
+    "locations": [
+      177,
+      402,
+      1120,
+      2281,
+      2366
+    ]
+  },
+  {
+    "name": "AspLEI",
+    "sequence": "GCGC",
+    "frequency": 17,
+    "locations": [
+      3,
+      106,
+      236,
+      257,
+      588,
+      653,
+      681,
+      714,
+      984,
+      1051,
+      1151,
+      1325,
+      1434,
+      1827,
+      1920,
+      2257,
+      2589
+    ]
+  },
+  {
+    "name": "AspMDI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "AspNI",
+    "sequence": "GGNNCC",
+    "frequency": 11,
+    "locations": [
+      235,
+      408,
+      417,
+      550,
+      836,
+      875,
+      1647,
+      1741,
+      1782,
+      1993,
+      2583
+    ]
+  },
+  {
+    "name": "AspS9I",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "AssI",
+    "sequence": "AGTACT",
+    "frequency": 1,
+    "locations": [
+      2177
+    ]
+  },
+  {
+    "name": "AstWI",
+    "sequence": "GRCGYC",
+    "frequency": 3,
+    "locations": [
+      235,
+      2235,
+      2617
+    ]
+  },
+  {
+    "name": "AsuC2I",
+    "sequence": "CCSGG",
+    "frequency": 7,
+    "locations": [
+      47,
+      82,
+      412,
+      413,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "AsuHPI",
+    "sequence": "GGTGA",
+    "frequency": 7,
+    "locations": [
+      12,
+      21,
+      2173,
+      2414,
+      1550,
+      1777,
+      2399
+    ]
+  },
+  {
+    "name": "AsuI",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "AsuIII",
+    "sequence": "GRCGYC",
+    "frequency": 3,
+    "locations": [
+      235,
+      2235,
+      2617
+    ]
+  },
+  {
+    "name": "AvaI",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "AvaII",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "AvcI",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "AviII",
+    "sequence": "TGCGCA",
+    "frequency": 2,
+    "locations": [
+      256,
+      1919
+    ]
+  },
+  {
+    "name": "Bac36I",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "BaeGI",
+    "sequence": "GKGCMC",
+    "frequency": 3,
+    "locations": [
+      177,
+      1120,
+      2366
+    ]
+  },
+  {
+    "name": "Bal228I",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "BamHI",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "BamNxI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "BanAI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "BanI",
+    "sequence": "GGYRCC",
+    "frequency": 4,
+    "locations": [
+      235,
+      408,
+      550,
+      1647
+    ]
+  },
+  {
+    "name": "BanII",
+    "sequence": "GRGCYC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "BauI",
+    "sequence": "CACGAG",
+    "frequency": 3,
+    "locations": [
+      2670,
+      979,
+      2363
+    ]
+  },
+  {
+    "name": "BavAI",
+    "sequence": "CAGCTG",
+    "frequency": 2,
+    "locations": [
+      306,
+      628
+    ]
+  },
+  {
+    "name": "BavAII",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "BavBI",
+    "sequence": "CAGCTG",
+    "frequency": 2,
+    "locations": [
+      306,
+      628
+    ]
+  },
+  {
+    "name": "BavBII",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "BavI",
+    "sequence": "CAGCTG",
+    "frequency": 2,
+    "locations": [
+      306,
+      628
+    ]
+  },
+  {
+    "name": "BbeI",
+    "sequence": "GGCGCC",
+    "frequency": 1,
+    "locations": [
+      235
+    ]
+  },
+  {
+    "name": "BbiII",
+    "sequence": "GRCGYC",
+    "frequency": 3,
+    "locations": [
+      235,
+      2235,
+      2617
+    ]
+  },
+  {
+    "name": "BbrI",
+    "sequence": "AAGCTT",
+    "frequency": 1,
+    "locations": [
+      447
+    ]
+  },
+  {
+    "name": "BbuI",
+    "sequence": "GCATGC",
+    "frequency": 1,
+    "locations": [
+      441
+    ]
+  },
+  {
+    "name": "Bbv12I",
+    "sequence": "GWGCWC",
+    "frequency": 5,
+    "locations": [
+      177,
+      402,
+      1120,
+      2281,
+      2366
+    ]
+  },
+  {
+    "name": "BbvAI",
+    "sequence": "GAANNNNTTC",
+    "frequency": 1,
+    "locations": [
+      2294
+    ]
+  },
+  {
+    "name": "BbvBI",
+    "sequence": "GGYRCC",
+    "frequency": 4,
+    "locations": [
+      235,
+      408,
+      550,
+      1647
+    ]
+  },
+  {
+    "name": "BbvI",
+    "sequence": "GCAGC",
+    "frequency": 12,
+    "locations": [
+      41,
+      1213,
+      1216,
+      1422,
+      2116,
+      254,
+      327,
+      630,
+      711,
+      729,
+      1148,
+      1750
+    ]
+  },
+  {
+    "name": "Bca77I",
+    "sequence": "WCCGGW",
+    "frequency": 3,
+    "locations": [
+      1012,
+      1159,
+      1990
+    ]
+  },
+  {
+    "name": "BccI",
+    "sequence": "CCATC",
+    "frequency": 3,
+    "locations": [
+      1735,
+      1859,
+      2146
+    ]
+  },
+  {
+    "name": "Bce22I",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "Bce243I",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "Bce4I",
+    "sequence": "GCNNNNNNNGC",
+    "frequency": 13,
+    "locations": [
+      179,
+      229,
+      236,
+      245,
+      275,
+      445,
+      544,
+      588,
+      672,
+      739,
+      853,
+      1425,
+      1813
+    ]
+  },
+  {
+    "name": "Bce751I",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "Bce83I",
+    "sequence": "CTTGAG",
+    "frequency": 4,
+    "locations": [
+      1174,
+      912,
+      1451,
+      2319
+    ]
+  },
+  {
+    "name": "BceAI",
+    "sequence": "ACGGC",
+    "frequency": 2,
+    "locations": [
+      387,
+      1292
+    ]
+  },
+  {
+    "name": "BceBI",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "BceCI",
+    "sequence": "GCNNNNNNNGC",
+    "frequency": 13,
+    "locations": [
+      179,
+      229,
+      236,
+      245,
+      275,
+      445,
+      544,
+      588,
+      672,
+      739,
+      853,
+      1425,
+      1813
+    ]
+  },
+  {
+    "name": "BcefI",
+    "sequence": "ACGGC",
+    "frequency": 2,
+    "locations": [
+      387,
+      1292
+    ]
+  },
+  {
+    "name": "BcgI",
+    "sequence": "CGANNNNNNTGC",
+    "frequency": 1,
+    "locations": [
+      2215
+    ]
+  },
+  {
+    "name": "BciBII",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "BciT130I",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "BciVI",
+    "sequence": "GTATCC",
+    "frequency": 2,
+    "locations": [
+      1015,
+      2542
+    ]
+  },
+  {
+    "name": "BcnI",
+    "sequence": "CCSGG",
+    "frequency": 7,
+    "locations": [
+      47,
+      82,
+      412,
+      413,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "Bco116I",
+    "sequence": "CTCTTC",
+    "frequency": 3,
+    "locations": [
+      290,
+      684,
+      2488
+    ]
+  },
+  {
+    "name": "Bco118I",
+    "sequence": "RCCGGY",
+    "frequency": 1,
+    "locations": [
+      1779
+    ]
+  },
+  {
+    "name": "Bco27I",
+    "sequence": "CCGG",
+    "frequency": 13,
+    "locations": [
+      48,
+      82,
+      413,
+      524,
+      1013,
+      1160,
+      1186,
+      1376,
+      1780,
+      1814,
+      1881,
+      1991,
+      2233
+    ]
+  },
+  {
+    "name": "Bco5I",
+    "sequence": "CTCTTC",
+    "frequency": 3,
+    "locations": [
+      290,
+      684,
+      2488
+    ]
+  },
+  {
+    "name": "BcoDI",
+    "sequence": "GTCTC",
+    "frequency": 3,
+    "locations": [
+      2531,
+      51,
+      1766
+    ]
+  },
+  {
+    "name": "BcoI",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "BcoKI",
+    "sequence": "CTCTTC",
+    "frequency": 3,
+    "locations": [
+      290,
+      684,
+      2488
+    ]
+  },
+  {
+    "name": "BcuAI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "BdiSI",
+    "sequence": "CTRYAG",
+    "frequency": 4,
+    "locations": [
+      435,
+      1071,
+      1262,
+      1940
+    ]
+  },
+  {
+    "name": "BecAII",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "BepI",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "BetI",
+    "sequence": "WCCGGW",
+    "frequency": 3,
+    "locations": [
+      1012,
+      1159,
+      1990
+    ]
+  },
+  {
+    "name": "BfaI",
+    "sequence": "CTAG",
+    "frequency": 4,
+    "locations": [
+      424,
+      1301,
+      1554,
+      1889
+    ]
+  },
+  {
+    "name": "Bfi57I",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "Bfi89I",
+    "sequence": "YGGCCR",
+    "frequency": 3,
+    "locations": [
+      388,
+      645,
+      2087
+    ]
+  },
+  {
+    "name": "BfiI",
+    "sequence": "ACTGGG",
+    "frequency": 2,
+    "locations": [
+      364,
+      1744
+    ]
+  },
+  {
+    "name": "BflI",
+    "sequence": "CCNNNNNNNGG",
+    "frequency": 6,
+    "locations": [
+      47,
+      648,
+      822,
+      840,
+      1006,
+      1285
+    ]
+  },
+  {
+    "name": "BfmI",
+    "sequence": "CTRYAG",
+    "frequency": 4,
+    "locations": [
+      435,
+      1071,
+      1262,
+      1940
+    ]
+  },
+  {
+    "name": "BfuAI",
+    "sequence": "ACCTGC",
+    "frequency": 1,
+    "locations": [
+      433
+    ]
+  },
+  {
+    "name": "BfuCI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "BfuI",
+    "sequence": "GTATCC",
+    "frequency": 2,
+    "locations": [
+      1015,
+      2542
+    ]
+  },
+  {
+    "name": "BglI",
+    "sequence": "GCCNNNNNGGC",
+    "frequency": 2,
+    "locations": [
+      245,
+      1813
+    ]
+  },
+  {
+    "name": "Bim19II",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "BinI",
+    "sequence": "GGATC",
+    "frequency": 10,
+    "locations": [
+      417,
+      1447,
+      1544,
+      2324,
+      418,
+      1373,
+      1459,
+      1557,
+      2021,
+      2342
+    ]
+  },
+  {
+    "name": "BisI",
+    "sequence": "GCNGC",
+    "frequency": 19,
+    "locations": [
+      41,
+      150,
+      254,
+      327,
+      630,
+      711,
+      729,
+      732,
+      850,
+      1005,
+      1148,
+      1213,
+      1216,
+      1422,
+      1750,
+      2089,
+      2116,
+      2211,
+      2440
+    ]
+  },
+  {
+    "name": "Bli736I",
+    "sequence": "GGTCTC",
+    "frequency": 1,
+    "locations": [
+      1766
+    ]
+  },
+  {
+    "name": "BloHI",
+    "sequence": "RGATCY",
+    "frequency": 7,
+    "locations": [
+      417,
+      1447,
+      1458,
+      1544,
+      1556,
+      2324,
+      2341
+    ]
+  },
+  {
+    "name": "BloHII",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "BlsI",
+    "sequence": "GCNGC",
+    "frequency": 19,
+    "locations": [
+      41,
+      150,
+      254,
+      327,
+      630,
+      711,
+      729,
+      732,
+      850,
+      1005,
+      1148,
+      1213,
+      1216,
+      1422,
+      1750,
+      2089,
+      2116,
+      2211,
+      2440
+    ]
+  },
+  {
+    "name": "BmcAI",
+    "sequence": "AGTACT",
+    "frequency": 1,
+    "locations": [
+      2177
+    ]
+  },
+  {
+    "name": "Bme12I",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "Bme1390I",
+    "sequence": "CCNGG",
+    "frequency": 12,
+    "locations": [
+      47,
+      82,
+      354,
+      412,
+      413,
+      545,
+      833,
+      954,
+      967,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "Bme142I",
+    "sequence": "RGCGCY",
+    "frequency": 3,
+    "locations": [
+      235,
+      680,
+      1050
+    ]
+  },
+  {
+    "name": "Bme1580I",
+    "sequence": "GKGCMC",
+    "frequency": 3,
+    "locations": [
+      177,
+      1120,
+      2366
+    ]
+  },
+  {
+    "name": "Bme18I",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "Bme216I",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "Bme361I",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "Bme585I",
+    "sequence": "CCCGC",
+    "frequency": 5,
+    "locations": [
+      598,
+      114,
+      124,
+      284,
+      655
+    ]
+  },
+  {
+    "name": "BmeRI",
+    "sequence": "GACNNNNNGTC",
+    "frequency": 1,
+    "locations": [
+      1694
+    ]
+  },
+  {
+    "name": "BmeT110I",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "BmgT120I",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "BmiI",
+    "sequence": "GGNNCC",
+    "frequency": 11,
+    "locations": [
+      235,
+      408,
+      417,
+      550,
+      836,
+      875,
+      1647,
+      1741,
+      1782,
+      1993,
+      2583
+    ]
+  },
+  {
+    "name": "BmrFI",
+    "sequence": "CCNGG",
+    "frequency": 12,
+    "locations": [
+      47,
+      82,
+      354,
+      412,
+      413,
+      545,
+      833,
+      954,
+      967,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "BmrI",
+    "sequence": "ACTGGG",
+    "frequency": 2,
+    "locations": [
+      364,
+      1744
+    ]
+  },
+  {
+    "name": "BmuI",
+    "sequence": "ACTGGG?NNNN?N",
+    "frequency": 9,
+    "locations": [
+      1209,
+      1222,
+      2170,
+      359,
+      360,
+      361,
+      1739,
+      1740,
+      1741
+    ]
+  },
+  {
+    "name": "BmyI",
+    "sequence": "GDGCHC",
+    "frequency": 5,
+    "locations": [
+      177,
+      402,
+      1120,
+      2281,
+      2366
+    ]
+  },
+  {
+    "name": "BnaI",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "BpcI",
+    "sequence": "CTRYAG",
+    "frequency": 4,
+    "locations": [
+      435,
+      1071,
+      1262,
+      1940
+    ]
+  },
+  {
+    "name": "BpmI",
+    "sequence": "CTGGAG",
+    "frequency": 1,
+    "locations": [
+      1784
+    ]
+  },
+  {
+    "name": "BpoAI",
+    "sequence": "ATTAAT",
+    "frequency": 3,
+    "locations": [
+      576,
+      635,
+      1870
+    ]
+  },
+  {
+    "name": "BptI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "Bpu95I",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "BpuAmI",
+    "sequence": "GAGCTC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "BpuEI",
+    "sequence": "CTTGAG",
+    "frequency": 4,
+    "locations": [
+      1174,
+      912,
+      1451,
+      2319
+    ]
+  },
+  {
+    "name": "BpuI",
+    "sequence": "GRGCYC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "BpuMI",
+    "sequence": "CCSGG",
+    "frequency": 7,
+    "locations": [
+      47,
+      82,
+      412,
+      413,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "BpvUI",
+    "sequence": "CGATCG",
+    "frequency": 2,
+    "locations": [
+      276,
+      2066
+    ]
+  },
+  {
+    "name": "BsaHI",
+    "sequence": "GRCGYC",
+    "frequency": 3,
+    "locations": [
+      235,
+      2235,
+      2617
+    ]
+  },
+  {
+    "name": "BsaI",
+    "sequence": "GGTCTC",
+    "frequency": 1,
+    "locations": [
+      1766
+    ]
+  },
+  {
+    "name": "BsaJI",
+    "sequence": "CCNNGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      412,
+      413,
+      545,
+      966
+    ]
+  },
+  {
+    "name": "BsaOI",
+    "sequence": "CGRYCG",
+    "frequency": 5,
+    "locations": [
+      276,
+      719,
+      1143,
+      2066,
+      2215
+    ]
+  },
+  {
+    "name": "BsaWI",
+    "sequence": "WCCGGW",
+    "frequency": 3,
+    "locations": [
+      1012,
+      1159,
+      1990
+    ]
+  },
+  {
+    "name": "BsaXI",
+    "sequence": "ACNNNNNCTCC",
+    "frequency": 1,
+    "locations": [
+      659
+    ]
+  },
+  {
+    "name": "Bsc107I",
+    "sequence": "CCNNNNNNNGG",
+    "frequency": 6,
+    "locations": [
+      47,
+      648,
+      822,
+      840,
+      1006,
+      1285
+    ]
+  },
+  {
+    "name": "Bsc4I",
+    "sequence": "CCNNNNNNNGG",
+    "frequency": 6,
+    "locations": [
+      47,
+      648,
+      822,
+      840,
+      1006,
+      1285
+    ]
+  },
+  {
+    "name": "BscAI",
+    "sequence": "GCATC",
+    "frequency": 8,
+    "locations": [
+      153,
+      229,
+      894,
+      1946,
+      2386,
+      78,
+      208,
+      2156
+    ]
+  },
+  {
+    "name": "BscBI",
+    "sequence": "GGNNCC",
+    "frequency": 11,
+    "locations": [
+      235,
+      408,
+      417,
+      550,
+      836,
+      875,
+      1647,
+      1741,
+      1782,
+      1993,
+      2583
+    ]
+  },
+  {
+    "name": "BscFI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "Bse118I",
+    "sequence": "RCCGGY",
+    "frequency": 1,
+    "locations": [
+      1779
+    ]
+  },
+  {
+    "name": "Bse15I",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "Bse16I",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "Bse17I",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "Bse1I",
+    "sequence": "ACTGG",
+    "frequency": 11,
+    "locations": [
+      1209,
+      1222,
+      2170,
+      365,
+      391,
+      606,
+      1339,
+      1745,
+      1863,
+      1906,
+      2345
+    ]
+  },
+  {
+    "name": "Bse24I",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "Bse3DI",
+    "sequence": "GCAATG",
+    "frequency": 2,
+    "locations": [
+      1753,
+      1935
+    ]
+  },
+  {
+    "name": "Bse634I",
+    "sequence": "RCCGGY",
+    "frequency": 1,
+    "locations": [
+      1779
+    ]
+  },
+  {
+    "name": "BseBI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "BseDI",
+    "sequence": "CCNNGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      412,
+      413,
+      545,
+      966
+    ]
+  },
+  {
+    "name": "BseGI",
+    "sequence": "GGATG",
+    "frequency": 5,
+    "locations": [
+      77,
+      321,
+      1679,
+      1860,
+      2147
+    ]
+  },
+  {
+    "name": "BseKI",
+    "sequence": "GCAGC",
+    "frequency": 12,
+    "locations": [
+      41,
+      1213,
+      1216,
+      1422,
+      2116,
+      254,
+      327,
+      630,
+      711,
+      729,
+      1148,
+      1750
+    ]
+  },
+  {
+    "name": "BseLI",
+    "sequence": "CCNNNNNNNGG",
+    "frequency": 6,
+    "locations": [
+      47,
+      648,
+      822,
+      840,
+      1006,
+      1285
+    ]
+  },
+  {
+    "name": "BseMI",
+    "sequence": "GCAATG",
+    "frequency": 2,
+    "locations": [
+      1753,
+      1935
+    ]
+  },
+  {
+    "name": "BseMII",
+    "sequence": "CTCAG",
+    "frequency": 5,
+    "locations": [
+      1081,
+      1490,
+      1656,
+      171,
+      2196
+    ]
+  },
+  {
+    "name": "BseNI",
+    "sequence": "ACTGG",
+    "frequency": 11,
+    "locations": [
+      1209,
+      1222,
+      2170,
+      365,
+      391,
+      606,
+      1339,
+      1745,
+      1863,
+      1906,
+      2345
+    ]
+  },
+  {
+    "name": "BseQI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "BseSI",
+    "sequence": "GKGCMC",
+    "frequency": 3,
+    "locations": [
+      177,
+      1120,
+      2366
+    ]
+  },
+  {
+    "name": "BseXI",
+    "sequence": "GCAGC",
+    "frequency": 12,
+    "locations": [
+      41,
+      1213,
+      1216,
+      1422,
+      2116,
+      254,
+      327,
+      630,
+      711,
+      729,
+      1148,
+      1750
+    ]
+  },
+  {
+    "name": "BseYI",
+    "sequence": "CCCAGC",
+    "frequency": 1,
+    "locations": [
+      1110
+    ]
+  },
+  {
+    "name": "BseZI",
+    "sequence": "CTCTTC",
+    "frequency": 3,
+    "locations": [
+      290,
+      684,
+      2488
+    ]
+  },
+  {
+    "name": "Bsh1236I",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "Bsh1285I",
+    "sequence": "CGRYCG",
+    "frequency": 5,
+    "locations": [
+      276,
+      719,
+      1143,
+      2066,
+      2215
+    ]
+  },
+  {
+    "name": "Bsh45I",
+    "sequence": "GWGCWC",
+    "frequency": 5,
+    "locations": [
+      177,
+      402,
+      1120,
+      2281,
+      2366
+    ]
+  },
+  {
+    "name": "BshFI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "BshGI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "BshI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "BshKI",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "BshNI",
+    "sequence": "GGYRCC",
+    "frequency": 4,
+    "locations": [
+      235,
+      408,
+      550,
+      1647
+    ]
+  },
+  {
+    "name": "BsiEI",
+    "sequence": "CGRYCG",
+    "frequency": 5,
+    "locations": [
+      276,
+      719,
+      1143,
+      2066,
+      2215
+    ]
+  },
+  {
+    "name": "BsiHKAI",
+    "sequence": "GWGCWC",
+    "frequency": 5,
+    "locations": [
+      177,
+      402,
+      1120,
+      2281,
+      2366
+    ]
+  },
+  {
+    "name": "BsiHKCI",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "BsiI",
+    "sequence": "CACGAG",
+    "frequency": 3,
+    "locations": [
+      2670,
+      979,
+      2363
+    ]
+  },
+  {
+    "name": "BsiLI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "BsiSI",
+    "sequence": "CCGG",
+    "frequency": 13,
+    "locations": [
+      48,
+      82,
+      413,
+      524,
+      1013,
+      1160,
+      1186,
+      1376,
+      1780,
+      1814,
+      1881,
+      1991,
+      2233
+    ]
+  },
+  {
+    "name": "BsiYI",
+    "sequence": "CCNNNNNNNGG",
+    "frequency": 6,
+    "locations": [
+      47,
+      648,
+      822,
+      840,
+      1006,
+      1285
+    ]
+  },
+  {
+    "name": "BsiZI",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "BslI",
+    "sequence": "CCNNNNNNNGG",
+    "frequency": 6,
+    "locations": [
+      47,
+      648,
+      822,
+      840,
+      1006,
+      1285
+    ]
+  },
+  {
+    "name": "BsmAI",
+    "sequence": "GTCTC",
+    "frequency": 3,
+    "locations": [
+      2531,
+      51,
+      1766
+    ]
+  },
+  {
+    "name": "BsmBI",
+    "sequence": "CGTCTC",
+    "frequency": 1,
+    "locations": [
+      51
+    ]
+  },
+  {
+    "name": "BsnI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "Bso31I",
+    "sequence": "GGTCTC",
+    "frequency": 1,
+    "locations": [
+      1766
+    ]
+  },
+  {
+    "name": "BsoBI",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "BsoCI",
+    "sequence": "GDGCHC",
+    "frequency": 5,
+    "locations": [
+      177,
+      402,
+      1120,
+      2281,
+      2366
+    ]
+  },
+  {
+    "name": "BsoFI",
+    "sequence": "GCNGC",
+    "frequency": 19,
+    "locations": [
+      41,
+      150,
+      254,
+      327,
+      630,
+      711,
+      729,
+      732,
+      850,
+      1005,
+      1148,
+      1213,
+      1216,
+      1422,
+      1750,
+      2089,
+      2116,
+      2211,
+      2440
+    ]
+  },
+  {
+    "name": "BsoMAI",
+    "sequence": "GTCTC",
+    "frequency": 3,
+    "locations": [
+      2531,
+      51,
+      1766
+    ]
+  },
+  {
+    "name": "Bsp105I",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "Bsp123I",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "Bsp1286I",
+    "sequence": "GDGCHC",
+    "frequency": 5,
+    "locations": [
+      177,
+      402,
+      1120,
+      2281,
+      2366
+    ]
+  },
+  {
+    "name": "Bsp143I",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "Bsp143II",
+    "sequence": "RGCGCY",
+    "frequency": 3,
+    "locations": [
+      235,
+      680,
+      1050
+    ]
+  },
+  {
+    "name": "Bsp153AI",
+    "sequence": "CAGCTG",
+    "frequency": 2,
+    "locations": [
+      306,
+      628
+    ]
+  },
+  {
+    "name": "Bsp1894I",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "Bsp2095I",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "Bsp211I",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "Bsp24I",
+    "sequence": "GACNNNNNNTGG",
+    "frequency": 2,
+    "locations": [
+      1486,
+      2611
+    ]
+  },
+  {
+    "name": "Bsp4009I",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "Bsp423I",
+    "sequence": "GCAGC",
+    "frequency": 12,
+    "locations": [
+      41,
+      1213,
+      1216,
+      1422,
+      2116,
+      254,
+      327,
+      630,
+      711,
+      729,
+      1148,
+      1750
+    ]
+  },
+  {
+    "name": "Bsp50I",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "Bsp519I",
+    "sequence": "GRGCYC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "Bsp63I",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "Bsp67I",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "Bsp6I",
+    "sequence": "GCNGC",
+    "frequency": 19,
+    "locations": [
+      41,
+      150,
+      254,
+      327,
+      630,
+      711,
+      729,
+      732,
+      850,
+      1005,
+      1148,
+      1213,
+      1216,
+      1422,
+      1750,
+      2089,
+      2116,
+      2211,
+      2440
+    ]
+  },
+  {
+    "name": "Bsp98I",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "BspAAII",
+    "sequence": "TCTAGA",
+    "frequency": 1,
+    "locations": [
+      423
+    ]
+  },
+  {
+    "name": "BspAAIII",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "BspACI",
+    "sequence": "CCGC",
+    "frequency": 34,
+    "locations": [
+      201,
+      227,
+      496,
+      599,
+      689,
+      851,
+      879,
+      1006,
+      1025,
+      1146,
+      1391,
+      1762,
+      1853,
+      2090,
+      2255,
+      2332,
+      2441,
+      2587,
+      75,
+      114,
+      124,
+      150,
+      188,
+      284,
+      655,
+      665,
+      732,
+      739,
+      760,
+      1256,
+      1400,
+      2044,
+      2211,
+      2540
+    ]
+  },
+  {
+    "name": "BspAI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "BspANI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "BspBI",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "BspBII",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "BspBRI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "BspCI",
+    "sequence": "CGATCG",
+    "frequency": 2,
+    "locations": [
+      276,
+      2066
+    ]
+  },
+  {
+    "name": "BspCNI",
+    "sequence": "CTCAG",
+    "frequency": 5,
+    "locations": [
+      1081,
+      1490,
+      1656,
+      171,
+      2196
+    ]
+  },
+  {
+    "name": "BspF4I",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "BspFI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "BspFNI",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "BspHI",
+    "sequence": "TCATGA",
+    "frequency": 3,
+    "locations": [
+      1526,
+      2534,
+      2639
+    ]
+  },
+  {
+    "name": "BspJI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "BspKI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "BspKT5I",
+    "sequence": "CTGAAG",
+    "frequency": 2,
+    "locations": [
+      1333,
+      2381
+    ]
+  },
+  {
+    "name": "BspKT6I",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "BspKT8I",
+    "sequence": "AAGCTT",
+    "frequency": 1,
+    "locations": [
+      447
+    ]
+  },
+  {
+    "name": "BspLAI",
+    "sequence": "GCGC",
+    "frequency": 17,
+    "locations": [
+      3,
+      106,
+      236,
+      257,
+      588,
+      653,
+      681,
+      714,
+      984,
+      1051,
+      1151,
+      1325,
+      1434,
+      1827,
+      1920,
+      2257,
+      2589
+    ]
+  },
+  {
+    "name": "BspLAIII",
+    "sequence": "AAGCTT",
+    "frequency": 1,
+    "locations": [
+      447
+    ]
+  },
+  {
+    "name": "BspLI",
+    "sequence": "GGNNCC",
+    "frequency": 11,
+    "locations": [
+      235,
+      408,
+      417,
+      550,
+      836,
+      875,
+      1647,
+      1741,
+      1782,
+      1993,
+      2583
+    ]
+  },
+  {
+    "name": "BspLS2I",
+    "sequence": "GDGCHC",
+    "frequency": 5,
+    "locations": [
+      177,
+      402,
+      1120,
+      2281,
+      2366
+    ]
+  },
+  {
+    "name": "BspLU11I",
+    "sequence": "ACATGT",
+    "frequency": 1,
+    "locations": [
+      806
+    ]
+  },
+  {
+    "name": "BspLU4I",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "BspM39I",
+    "sequence": "CAGCTG",
+    "frequency": 2,
+    "locations": [
+      306,
+      628
+    ]
+  },
+  {
+    "name": "BspMAI",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "BspMI",
+    "sequence": "ACCTGC",
+    "frequency": 1,
+    "locations": [
+      433
+    ]
+  },
+  {
+    "name": "BspMKI",
+    "sequence": "GTCGAC",
+    "frequency": 1,
+    "locations": [
+      429
+    ]
+  },
+  {
+    "name": "BspNI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "BspO4I",
+    "sequence": "CAGCTG",
+    "frequency": 2,
+    "locations": [
+      306,
+      628
+    ]
+  },
+  {
+    "name": "BspOVI",
+    "sequence": "GACNNNNNGTC",
+    "frequency": 1,
+    "locations": [
+      1694
+    ]
+  },
+  {
+    "name": "BspPI",
+    "sequence": "GGATC",
+    "frequency": 10,
+    "locations": [
+      417,
+      1447,
+      1544,
+      2324,
+      418,
+      1373,
+      1459,
+      1557,
+      2021,
+      2342
+    ]
+  },
+  {
+    "name": "BspQI",
+    "sequence": "GCTCTTCNNNN",
+    "frequency": 1,
+    "locations": [
+      683
+    ]
+  },
+  {
+    "name": "BspRI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "BspST5I",
+    "sequence": "GCATC",
+    "frequency": 8,
+    "locations": [
+      153,
+      229,
+      894,
+      1946,
+      2386,
+      78,
+      208,
+      2156
+    ]
+  },
+  {
+    "name": "BspT107I",
+    "sequence": "GGYRCC",
+    "frequency": 4,
+    "locations": [
+      235,
+      408,
+      550,
+      1647
+    ]
+  },
+  {
+    "name": "BspTNI",
+    "sequence": "GGTCTC",
+    "frequency": 1,
+    "locations": [
+      1766
+    ]
+  },
+  {
+    "name": "BspWI",
+    "sequence": "GCNNNNNNNGC",
+    "frequency": 13,
+    "locations": [
+      179,
+      229,
+      236,
+      245,
+      275,
+      445,
+      544,
+      588,
+      672,
+      739,
+      853,
+      1425,
+      1813
+    ]
+  },
+  {
+    "name": "BsrAI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "BsrBI",
+    "sequence": "CCGCTC",
+    "frequency": 3,
+    "locations": [
+      496,
+      737,
+      2538
+    ]
+  },
+  {
+    "name": "BsrDI",
+    "sequence": "GCAATG",
+    "frequency": 2,
+    "locations": [
+      1753,
+      1935
+    ]
+  },
+  {
+    "name": "BsrFI",
+    "sequence": "RCCGGY",
+    "frequency": 1,
+    "locations": [
+      1779
+    ]
+  },
+  {
+    "name": "BsrI",
+    "sequence": "ACTGG",
+    "frequency": 11,
+    "locations": [
+      1209,
+      1222,
+      2170,
+      365,
+      391,
+      606,
+      1339,
+      1745,
+      1863,
+      1906,
+      2345
+    ]
+  },
+  {
+    "name": "BsrSI",
+    "sequence": "ACTGG",
+    "frequency": 11,
+    "locations": [
+      1209,
+      1222,
+      2170,
+      365,
+      391,
+      606,
+      1339,
+      1745,
+      1863,
+      1906,
+      2345
+    ]
+  },
+  {
+    "name": "BssAI",
+    "sequence": "RCCGGY",
+    "frequency": 1,
+    "locations": [
+      1779
+    ]
+  },
+  {
+    "name": "BssECI",
+    "sequence": "CCNNGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      412,
+      413,
+      545,
+      966
+    ]
+  },
+  {
+    "name": "BssIMI",
+    "sequence": "GGGTC",
+    "frequency": 3,
+    "locations": [
+      1480,
+      999,
+      1768
+    ]
+  },
+  {
+    "name": "BssKI",
+    "sequence": "CCNGG",
+    "frequency": 12,
+    "locations": [
+      47,
+      82,
+      354,
+      412,
+      413,
+      545,
+      833,
+      954,
+      967,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "BssMI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "BssNI",
+    "sequence": "GRCGYC",
+    "frequency": 3,
+    "locations": [
+      235,
+      2235,
+      2617
+    ]
+  },
+  {
+    "name": "BssSI",
+    "sequence": "CACGAG",
+    "frequency": 3,
+    "locations": [
+      2670,
+      979,
+      2363
+    ]
+  },
+  {
+    "name": "Bst100I",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "Bst11I",
+    "sequence": "ACTGG",
+    "frequency": 11,
+    "locations": [
+      1209,
+      1222,
+      2170,
+      365,
+      391,
+      606,
+      1339,
+      1745,
+      1863,
+      1906,
+      2345
+    ]
+  },
+  {
+    "name": "Bst12I",
+    "sequence": "GCAGC",
+    "frequency": 12,
+    "locations": [
+      41,
+      1213,
+      1216,
+      1422,
+      2116,
+      254,
+      327,
+      630,
+      711,
+      729,
+      1148,
+      1750
+    ]
+  },
+  {
+    "name": "Bst19I",
+    "sequence": "GCATC",
+    "frequency": 8,
+    "locations": [
+      153,
+      229,
+      894,
+      1946,
+      2386,
+      78,
+      208,
+      2156
+    ]
+  },
+  {
+    "name": "Bst19II",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "Bst1I",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "Bst2BI",
+    "sequence": "CACGAG",
+    "frequency": 3,
+    "locations": [
+      2670,
+      979,
+      2363
+    ]
+  },
+  {
+    "name": "Bst2I",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "Bst2UI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "Bst31NI",
+    "sequence": "CCGCTC",
+    "frequency": 3,
+    "locations": [
+      496,
+      737,
+      2538
+    ]
+  },
+  {
+    "name": "Bst31TI",
+    "sequence": "GGATC",
+    "frequency": 10,
+    "locations": [
+      417,
+      1447,
+      1544,
+      2324,
+      418,
+      1373,
+      1459,
+      1557,
+      2021,
+      2342
+    ]
+  },
+  {
+    "name": "Bst38I",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "Bst40I",
+    "sequence": "CCGG",
+    "frequency": 13,
+    "locations": [
+      48,
+      82,
+      413,
+      524,
+      1013,
+      1160,
+      1186,
+      1376,
+      1780,
+      1814,
+      1881,
+      1991,
+      2233
+    ]
+  },
+  {
+    "name": "Bst4CI",
+    "sequence": "ACNGT",
+    "frequency": 8,
+    "locations": [
+      19,
+      54,
+      262,
+      768,
+      839,
+      1309,
+      1622,
+      2137
+    ]
+  },
+  {
+    "name": "Bst6I",
+    "sequence": "CTCTTC",
+    "frequency": 3,
+    "locations": [
+      290,
+      684,
+      2488
+    ]
+  },
+  {
+    "name": "Bst71I",
+    "sequence": "GCAGC",
+    "frequency": 12,
+    "locations": [
+      41,
+      1213,
+      1216,
+      1422,
+      2116,
+      254,
+      327,
+      630,
+      711,
+      729,
+      1148,
+      1750
+    ]
+  },
+  {
+    "name": "BstACI",
+    "sequence": "GRCGYC",
+    "frequency": 3,
+    "locations": [
+      235,
+      2235,
+      2617
+    ]
+  },
+  {
+    "name": "BstAPI",
+    "sequence": "GCANNNNNTGC",
+    "frequency": 1,
+    "locations": [
+      179
+    ]
+  },
+  {
+    "name": "BstB7SI",
+    "sequence": "RCCGGY",
+    "frequency": 1,
+    "locations": [
+      1779
+    ]
+  },
+  {
+    "name": "BstC8I",
+    "sequence": "GCNNGC",
+    "frequency": 14,
+    "locations": [
+      136,
+      284,
+      304,
+      308,
+      437,
+      441,
+      445,
+      597,
+      626,
+      735,
+      821,
+      858,
+      1418,
+      1809
+    ]
+  },
+  {
+    "name": "BstD102I",
+    "sequence": "CCGCTC",
+    "frequency": 3,
+    "locations": [
+      496,
+      737,
+      2538
+    ]
+  },
+  {
+    "name": "BstDEI",
+    "sequence": "CTNAG",
+    "frequency": 6,
+    "locations": [
+      171,
+      1081,
+      1490,
+      1656,
+      2196,
+      2622
+    ]
+  },
+  {
+    "name": "BstENII",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "BstF5I",
+    "sequence": "GGATG",
+    "frequency": 5,
+    "locations": [
+      77,
+      321,
+      1679,
+      1860,
+      2147
+    ]
+  },
+  {
+    "name": "BstFI",
+    "sequence": "AAGCTT",
+    "frequency": 1,
+    "locations": [
+      447
+    ]
+  },
+  {
+    "name": "BstFNI",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "BstFZ438I",
+    "sequence": "CCCGC",
+    "frequency": 5,
+    "locations": [
+      598,
+      114,
+      124,
+      284,
+      655
+    ]
+  },
+  {
+    "name": "BstGZ53I",
+    "sequence": "CGTCTC",
+    "frequency": 1,
+    "locations": [
+      51
+    ]
+  },
+  {
+    "name": "BstH2I",
+    "sequence": "RGCGCY",
+    "frequency": 3,
+    "locations": [
+      235,
+      680,
+      1050
+    ]
+  },
+  {
+    "name": "BstH9I",
+    "sequence": "GGATC",
+    "frequency": 10,
+    "locations": [
+      417,
+      1447,
+      1544,
+      2324,
+      418,
+      1373,
+      1459,
+      1557,
+      2021,
+      2342
+    ]
+  },
+  {
+    "name": "BstHHI",
+    "sequence": "GCGC",
+    "frequency": 17,
+    "locations": [
+      3,
+      106,
+      236,
+      257,
+      588,
+      653,
+      681,
+      714,
+      984,
+      1051,
+      1151,
+      1325,
+      1434,
+      1827,
+      1920,
+      2257,
+      2589
+    ]
+  },
+  {
+    "name": "BstI",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "BstJZ301I",
+    "sequence": "CTNAG",
+    "frequency": 6,
+    "locations": [
+      171,
+      1081,
+      1490,
+      1656,
+      2196,
+      2622
+    ]
+  },
+  {
+    "name": "BstKTI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "BstM6I",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "BstMAI",
+    "sequence": "GTCTCNNNNN",
+    "frequency": 3,
+    "locations": [
+      2531,
+      46,
+      1761
+    ]
+  },
+  {
+    "name": "BstMBI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "BstMCI",
+    "sequence": "CGRYCG",
+    "frequency": 5,
+    "locations": [
+      276,
+      719,
+      1143,
+      2066,
+      2215
+    ]
+  },
+  {
+    "name": "BstMWI",
+    "sequence": "GCNNNNNNNGC",
+    "frequency": 13,
+    "locations": [
+      179,
+      229,
+      236,
+      245,
+      275,
+      445,
+      544,
+      588,
+      672,
+      739,
+      853,
+      1425,
+      1813
+    ]
+  },
+  {
+    "name": "BstMZ611I",
+    "sequence": "CCNGG",
+    "frequency": 12,
+    "locations": [
+      47,
+      82,
+      354,
+      412,
+      413,
+      545,
+      833,
+      954,
+      967,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "BstNI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "BstNSI",
+    "sequence": "RCATGY",
+    "frequency": 3,
+    "locations": [
+      37,
+      441,
+      806
+    ]
+  },
+  {
+    "name": "BstOI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "BstPZ418I",
+    "sequence": "GGATG",
+    "frequency": 5,
+    "locations": [
+      77,
+      321,
+      1679,
+      1860,
+      2147
+    ]
+  },
+  {
+    "name": "BstSCI",
+    "sequence": "CCNGG",
+    "frequency": 12,
+    "locations": [
+      47,
+      82,
+      354,
+      412,
+      413,
+      545,
+      833,
+      954,
+      967,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "BstSFI",
+    "sequence": "CTRYAG",
+    "frequency": 4,
+    "locations": [
+      435,
+      1071,
+      1262,
+      1940
+    ]
+  },
+  {
+    "name": "BstSI",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "BstSLI",
+    "sequence": "GKGCMC",
+    "frequency": 3,
+    "locations": [
+      177,
+      1120,
+      2366
+    ]
+  },
+  {
+    "name": "BstUI",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "BstV1I",
+    "sequence": "GCAGC",
+    "frequency": 12,
+    "locations": [
+      41,
+      1213,
+      1216,
+      1422,
+      2116,
+      254,
+      327,
+      630,
+      711,
+      729,
+      1148,
+      1750
+    ]
+  },
+  {
+    "name": "BstX2I",
+    "sequence": "RGATCY",
+    "frequency": 7,
+    "locations": [
+      417,
+      1447,
+      1458,
+      1544,
+      1556,
+      2324,
+      2341
+    ]
+  },
+  {
+    "name": "BstYI",
+    "sequence": "RGATCY",
+    "frequency": 7,
+    "locations": [
+      417,
+      1447,
+      1458,
+      1544,
+      1556,
+      2324,
+      2341
+    ]
+  },
+  {
+    "name": "Bsu1532I",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "Bsu1854I",
+    "sequence": "GRGCYC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "Bsu54I",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "Bsu6I",
+    "sequence": "CTCTTC",
+    "frequency": 3,
+    "locations": [
+      290,
+      684,
+      2488
+    ]
+  },
+  {
+    "name": "BsuBI",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "BsuFI",
+    "sequence": "CCGG",
+    "frequency": 13,
+    "locations": [
+      48,
+      82,
+      413,
+      524,
+      1013,
+      1160,
+      1186,
+      1376,
+      1780,
+      1814,
+      1881,
+      1991,
+      2233
+    ]
+  },
+  {
+    "name": "BsuRI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "BteI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "BthAI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "BthCI",
+    "sequence": "GCNGC",
+    "frequency": 19,
+    "locations": [
+      41,
+      150,
+      254,
+      327,
+      630,
+      711,
+      729,
+      732,
+      850,
+      1005,
+      1148,
+      1213,
+      1216,
+      1422,
+      1750,
+      2089,
+      2116,
+      2211,
+      2440
+    ]
+  },
+  {
+    "name": "BthDI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "BthEI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "BtkI",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "BtkII",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "BtsCI",
+    "sequence": "GGATGNN",
+    "frequency": 5,
+    "locations": [
+      77,
+      321,
+      1677,
+      1858,
+      2145
+    ]
+  },
+  {
+    "name": "BtsI",
+    "sequence": "GCAGTG",
+    "frequency": 3,
+    "locations": [
+      2092,
+      593,
+      2120
+    ]
+  },
+  {
+    "name": "BtsIMutI",
+    "sequence": "CAGTG",
+    "frequency": 10,
+    "locations": [
+      392,
+      1492,
+      1641,
+      1746,
+      2093,
+      593,
+      702,
+      1208,
+      1221,
+      2120
+    ]
+  },
+  {
+    "name": "BveI",
+    "sequence": "ACCTGC",
+    "frequency": 1,
+    "locations": [
+      433
+    ]
+  },
+  {
+    "name": "BvuI",
+    "sequence": "GRGCYC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "Cac8I",
+    "sequence": "GCNNGC",
+    "frequency": 14,
+    "locations": [
+      136,
+      284,
+      304,
+      308,
+      437,
+      441,
+      445,
+      597,
+      626,
+      735,
+      821,
+      858,
+      1418,
+      1809
+    ]
+  },
+  {
+    "name": "CacI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "CaiI",
+    "sequence": "CAGNNNCTG",
+    "frequency": 1,
+    "locations": [
+      1217
+    ]
+  },
+  {
+    "name": "CauI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "CauII",
+    "sequence": "CCSGG",
+    "frequency": 7,
+    "locations": [
+      47,
+      82,
+      412,
+      413,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "CboI",
+    "sequence": "CCGG",
+    "frequency": 13,
+    "locations": [
+      48,
+      82,
+      413,
+      524,
+      1013,
+      1160,
+      1186,
+      1376,
+      1780,
+      1814,
+      1881,
+      1991,
+      2233
+    ]
+  },
+  {
+    "name": "CbrI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "CciI",
+    "sequence": "tcatga",
+    "frequency": 3,
+    "locations": [
+      1526,
+      2534,
+      2639
+    ]
+  },
+  {
+    "name": "CcuI",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "CcyI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "CdiI",
+    "sequence": "CATCG",
+    "frequency": 2,
+    "locations": [
+      1947,
+      2351
+    ]
+  },
+  {
+    "name": "CelI",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "CflI",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "CfoI",
+    "sequence": "GCGC",
+    "frequency": 17,
+    "locations": [
+      3,
+      106,
+      236,
+      257,
+      588,
+      653,
+      681,
+      714,
+      984,
+      1051,
+      1151,
+      1325,
+      1434,
+      1827,
+      1920,
+      2257,
+      2589
+    ]
+  },
+  {
+    "name": "Cfr10I",
+    "sequence": "RCCGGY",
+    "frequency": 1,
+    "locations": [
+      1779
+    ]
+  },
+  {
+    "name": "Cfr13I",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "Cfr6I",
+    "sequence": "CAGCTG",
+    "frequency": 2,
+    "locations": [
+      306,
+      628
+    ]
+  },
+  {
+    "name": "Cfr9I",
+    "sequence": "CCCGGG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "CfrA4I",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "CfrI",
+    "sequence": "YGGCCR",
+    "frequency": 3,
+    "locations": [
+      388,
+      645,
+      2087
+    ]
+  },
+  {
+    "name": "CfrJ4I",
+    "sequence": "CCCGGG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "CfuI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "CfuII",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "ChaI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "CjeI",
+    "sequence": "CCANNNNNNGT",
+    "frequency": 8,
+    "locations": [
+      182,
+      833,
+      1388,
+      2611,
+      302,
+      1309,
+      1387,
+      1487
+    ]
+  },
+  {
+    "name": "CjePI",
+    "sequence": "CCANNNNNNNTC",
+    "frequency": 5,
+    "locations": [
+      1339,
+      2611,
+      1486,
+      1606,
+      2078
+    ]
+  },
+  {
+    "name": "CltI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "CpfI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "CseI",
+    "sequence": "gacgc",
+    "frequency": 4,
+    "locations": [
+      908,
+      1486,
+      108,
+      2236
+    ]
+  },
+  {
+    "name": "Csp68KI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "Csp68KVI",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "Csp6I",
+    "sequence": "GTAC",
+    "frequency": 3,
+    "locations": [
+      168,
+      409,
+      2178
+    ]
+  },
+  {
+    "name": "CspKVI",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "CstI",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "CstMI",
+    "sequence": "AAGGAG",
+    "frequency": 2,
+    "locations": [
+      215,
+      2052
+    ]
+  },
+  {
+    "name": "CthII",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "CviAI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "CviAII",
+    "sequence": "CATG",
+    "frequency": 11,
+    "locations": [
+      38,
+      442,
+      461,
+      807,
+      1527,
+      2018,
+      2028,
+      2106,
+      2142,
+      2535,
+      2640
+    ]
+  },
+  {
+    "name": "CviBI",
+    "sequence": "GANTC",
+    "frequency": 6,
+    "locations": [
+      427,
+      641,
+      706,
+      781,
+      1177,
+      1694
+    ]
+  },
+  {
+    "name": "CviJI",
+    "sequence": "RGCY",
+    "frequency": 45,
+    "locations": [
+      43,
+      62,
+      95,
+      135,
+      139,
+      253,
+      287,
+      307,
+      389,
+      403,
+      448,
+      470,
+      522,
+      543,
+      565,
+      629,
+      646,
+      728,
+      747,
+      820,
+      831,
+      849,
+      875,
+      973,
+      1063,
+      1109,
+      1114,
+      1139,
+      1218,
+      1283,
+      1294,
+      1337,
+      1366,
+      1729,
+      1741,
+      1782,
+      1808,
+      1812,
+      1821,
+      1887,
+      1977,
+      1987,
+      2050,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "CviKI-1",
+    "sequence": "RGCY",
+    "frequency": 45,
+    "locations": [
+      43,
+      62,
+      95,
+      135,
+      139,
+      253,
+      287,
+      307,
+      389,
+      403,
+      448,
+      470,
+      522,
+      543,
+      565,
+      629,
+      646,
+      728,
+      747,
+      820,
+      831,
+      849,
+      875,
+      973,
+      1063,
+      1109,
+      1114,
+      1139,
+      1218,
+      1283,
+      1294,
+      1337,
+      1366,
+      1729,
+      1741,
+      1782,
+      1808,
+      1812,
+      1821,
+      1887,
+      1977,
+      1987,
+      2050,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "CviQI",
+    "sequence": "GTAC",
+    "frequency": 3,
+    "locations": [
+      168,
+      409,
+      2178
+    ]
+  },
+  {
+    "name": "CviRI",
+    "sequence": "TGCA",
+    "frequency": 13,
+    "locations": [
+      40,
+      178,
+      329,
+      436,
+      444,
+      632,
+      1121,
+      1417,
+      1752,
+      1842,
+      2035,
+      2123,
+      2367
+    ]
+  },
+  {
+    "name": "CviRII",
+    "sequence": "GTAC",
+    "frequency": 3,
+    "locations": [
+      168,
+      409,
+      2178
+    ]
+  },
+  {
+    "name": "CviTI",
+    "sequence": "RGCY",
+    "frequency": 45,
+    "locations": [
+      43,
+      62,
+      95,
+      135,
+      139,
+      253,
+      287,
+      307,
+      389,
+      403,
+      448,
+      470,
+      522,
+      543,
+      565,
+      629,
+      646,
+      728,
+      747,
+      820,
+      831,
+      849,
+      875,
+      973,
+      1063,
+      1109,
+      1114,
+      1139,
+      1218,
+      1283,
+      1294,
+      1337,
+      1366,
+      1729,
+      1741,
+      1782,
+      1808,
+      1812,
+      1821,
+      1887,
+      1977,
+      1987,
+      2050,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "DdeI",
+    "sequence": "CTNAG",
+    "frequency": 6,
+    "locations": [
+      171,
+      1081,
+      1490,
+      1656,
+      2196,
+      2622
+    ]
+  },
+  {
+    "name": "DinI",
+    "sequence": "GGCGCC",
+    "frequency": 1,
+    "locations": [
+      235
+    ]
+  },
+  {
+    "name": "DmaI",
+    "sequence": "CAGCTG",
+    "frequency": 2,
+    "locations": [
+      306,
+      628
+    ]
+  },
+  {
+    "name": "DpaI",
+    "sequence": "AGTACT",
+    "frequency": 1,
+    "locations": [
+      2177
+    ]
+  },
+  {
+    "name": "DpnI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "DpnII",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "DraI",
+    "sequence": "TTTAAA",
+    "frequency": 3,
+    "locations": [
+      1563,
+      1582,
+      2274
+    ]
+  },
+  {
+    "name": "DraII",
+    "sequence": "RGGNCCY",
+    "frequency": 1,
+    "locations": [
+      2674
+    ]
+  },
+  {
+    "name": "DrdI",
+    "sequence": "GACNNNNNNGTC",
+    "frequency": 2,
+    "locations": [
+      91,
+      908
+    ]
+  },
+  {
+    "name": "DriI",
+    "sequence": "GACNNNNNGTC",
+    "frequency": 1,
+    "locations": [
+      1694
+    ]
+  },
+  {
+    "name": "DsaII",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "DsaIII",
+    "sequence": "RGATCY",
+    "frequency": 7,
+    "locations": [
+      417,
+      1447,
+      1458,
+      1544,
+      1556,
+      2324,
+      2341
+    ]
+  },
+  {
+    "name": "DsaIV",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "DsaV",
+    "sequence": "CCNGG",
+    "frequency": 12,
+    "locations": [
+      47,
+      82,
+      354,
+      412,
+      413,
+      545,
+      833,
+      954,
+      967,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "DseDI",
+    "sequence": "GACNNNNNNGTC",
+    "frequency": 2,
+    "locations": [
+      91,
+      908
+    ]
+  },
+  {
+    "name": "EacI",
+    "sequence": "GGATC",
+    "frequency": 10,
+    "locations": [
+      417,
+      1447,
+      1544,
+      2324,
+      418,
+      1373,
+      1459,
+      1557,
+      2021,
+      2342
+    ]
+  },
+  {
+    "name": "EaeAI",
+    "sequence": "CCCGGG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "EaeI",
+    "sequence": "YGGCCR",
+    "frequency": 3,
+    "locations": [
+      388,
+      645,
+      2087
+    ]
+  },
+  {
+    "name": "EagBI",
+    "sequence": "CGATCG",
+    "frequency": 2,
+    "locations": [
+      276,
+      2066
+    ]
+  },
+  {
+    "name": "EagMI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "Eam1104I",
+    "sequence": "CTCTTC",
+    "frequency": 3,
+    "locations": [
+      290,
+      684,
+      2488
+    ]
+  },
+  {
+    "name": "Eam1105I",
+    "sequence": "GACNNNNNGTC",
+    "frequency": 1,
+    "locations": [
+      1694
+    ]
+  },
+  {
+    "name": "EarI",
+    "sequence": "CTCTTC",
+    "frequency": 3,
+    "locations": [
+      290,
+      684,
+      2488
+    ]
+  },
+  {
+    "name": "EciI",
+    "sequence": "GGCGGA",
+    "frequency": 3,
+    "locations": [
+      878,
+      1024,
+      1852
+    ]
+  },
+  {
+    "name": "Ecl136II",
+    "sequence": "GAGCTC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "Ecl18kI",
+    "sequence": "CCNGG",
+    "frequency": 12,
+    "locations": [
+      47,
+      82,
+      354,
+      412,
+      413,
+      545,
+      833,
+      954,
+      967,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "Ecl2zI",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "Ecl37kI",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "EclHKI",
+    "sequence": "GACNNNNNGTC",
+    "frequency": 1,
+    "locations": [
+      1694
+    ]
+  },
+  {
+    "name": "EclI",
+    "sequence": "CAGCTG",
+    "frequency": 2,
+    "locations": [
+      306,
+      628
+    ]
+  },
+  {
+    "name": "EclRI",
+    "sequence": "CCCGGG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "Eco137kI",
+    "sequence": "CCNGG",
+    "frequency": 12,
+    "locations": [
+      47,
+      82,
+      354,
+      412,
+      413,
+      545,
+      833,
+      954,
+      967,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "Eco13kI",
+    "sequence": "CCNGG",
+    "frequency": 12,
+    "locations": [
+      47,
+      82,
+      354,
+      412,
+      413,
+      545,
+      833,
+      954,
+      967,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "Eco1831I",
+    "sequence": "CCSGG",
+    "frequency": 7,
+    "locations": [
+      47,
+      82,
+      412,
+      413,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "Eco21kI",
+    "sequence": "CCNGG",
+    "frequency": 12,
+    "locations": [
+      47,
+      82,
+      354,
+      412,
+      413,
+      545,
+      833,
+      954,
+      967,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "Eco24I",
+    "sequence": "GRGCYC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "Eco255I",
+    "sequence": "AGTACT",
+    "frequency": 1,
+    "locations": [
+      2177
+    ]
+  },
+  {
+    "name": "Eco27kI",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "Eco31I",
+    "sequence": "GGTCTC",
+    "frequency": 1,
+    "locations": [
+      1766
+    ]
+  },
+  {
+    "name": "Eco47I",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "Eco53kI",
+    "sequence": "GAGCTC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "Eco57I",
+    "sequence": "CTGAAG",
+    "frequency": 2,
+    "locations": [
+      1333,
+      2381
+    ]
+  },
+  {
+    "name": "Eco57MI",
+    "sequence": "CTGRAG",
+    "frequency": 3,
+    "locations": [
+      1333,
+      1784,
+      2381
+    ]
+  },
+  {
+    "name": "Eco64I",
+    "sequence": "GGYRCC",
+    "frequency": 4,
+    "locations": [
+      235,
+      408,
+      550,
+      1647
+    ]
+  },
+  {
+    "name": "Eco75KI",
+    "sequence": "GRGCYC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "Eco78I",
+    "sequence": "GGCGCC",
+    "frequency": 1,
+    "locations": [
+      235
+    ]
+  },
+  {
+    "name": "Eco88I",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "EcoA4I",
+    "sequence": "GGTCTC",
+    "frequency": 1,
+    "locations": [
+      1766
+    ]
+  },
+  {
+    "name": "EcoHI",
+    "sequence": "CCSGG",
+    "frequency": 7,
+    "locations": [
+      47,
+      82,
+      412,
+      413,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "EcoHK31I",
+    "sequence": "YGGCCR",
+    "frequency": 3,
+    "locations": [
+      388,
+      645,
+      2087
+    ]
+  },
+  {
+    "name": "EcoICRI",
+    "sequence": "GAGCTC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "EcoO109I",
+    "sequence": "RGGNCCY",
+    "frequency": 1,
+    "locations": [
+      2674
+    ]
+  },
+  {
+    "name": "EcoO44I",
+    "sequence": "GGTCTC",
+    "frequency": 1,
+    "locations": [
+      1766
+    ]
+  },
+  {
+    "name": "EcoP15I",
+    "sequence": "CAGCAG",
+    "frequency": 3,
+    "locations": [
+      1214,
+      1423,
+      1330
+    ]
+  },
+  {
+    "name": "EcoRI",
+    "sequence": "GAATTC",
+    "frequency": 1,
+    "locations": [
+      396
+    ]
+  },
+  {
+    "name": "EcoRII",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "EcoT38I",
+    "sequence": "GRGCYC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "EcoVIII",
+    "sequence": "AAGCTT",
+    "frequency": 1,
+    "locations": [
+      447
+    ]
+  },
+  {
+    "name": "EgeI",
+    "sequence": "GGCGCC",
+    "frequency": 1,
+    "locations": [
+      235
+    ]
+  },
+  {
+    "name": "EheI",
+    "sequence": "GGCGCC",
+    "frequency": 1,
+    "locations": [
+      235
+    ]
+  },
+  {
+    "name": "ErhB9I",
+    "sequence": "CGATCG",
+    "frequency": 2,
+    "locations": [
+      276,
+      2066
+    ]
+  },
+  {
+    "name": "ErpI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "EsaBC3I",
+    "sequence": "TCGA",
+    "frequency": 4,
+    "locations": [
+      400,
+      430,
+      906,
+      2350
+    ]
+  },
+  {
+    "name": "EsaBC4I",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "Esp3I",
+    "sequence": "CGTCTC",
+    "frequency": 1,
+    "locations": [
+      51
+    ]
+  },
+  {
+    "name": "FaeI",
+    "sequence": "CATG",
+    "frequency": 11,
+    "locations": [
+      38,
+      442,
+      461,
+      807,
+      1527,
+      2018,
+      2028,
+      2106,
+      2142,
+      2535,
+      2640
+    ]
+  },
+  {
+    "name": "FaiI",
+    "sequence": "YATR",
+    "frequency": 33,
+    "locations": [
+      38,
+      147,
+      183,
+      185,
+      442,
+      461,
+      467,
+      516,
+      531,
+      807,
+      871,
+      944,
+      1060,
+      1249,
+      1527,
+      1599,
+      1601,
+      1603,
+      1683,
+      1974,
+      2018,
+      2028,
+      2106,
+      2112,
+      2125,
+      2142,
+      2208,
+      2263,
+      2484,
+      2535,
+      2547,
+      2640,
+      2653
+    ]
+  },
+  {
+    "name": "FalII",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "FatI",
+    "sequence": "CATG",
+    "frequency": 11,
+    "locations": [
+      38,
+      442,
+      461,
+      807,
+      1527,
+      2018,
+      2028,
+      2106,
+      2142,
+      2535,
+      2640
+    ]
+  },
+  {
+    "name": "FauBII",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "FauI",
+    "sequence": "CCCGC",
+    "frequency": 5,
+    "locations": [
+      598,
+      114,
+      124,
+      284,
+      655
+    ]
+  },
+  {
+    "name": "FauNDI",
+    "sequence": "CATATG",
+    "frequency": 1,
+    "locations": [
+      183
+    ]
+  },
+  {
+    "name": "FblI",
+    "sequence": "GTMKAC",
+    "frequency": 1,
+    "locations": [
+      429
+    ]
+  },
+  {
+    "name": "FbrI",
+    "sequence": "GCNGC",
+    "frequency": 19,
+    "locations": [
+      41,
+      150,
+      254,
+      327,
+      630,
+      711,
+      729,
+      732,
+      850,
+      1005,
+      1148,
+      1213,
+      1216,
+      1422,
+      1750,
+      2089,
+      2116,
+      2211,
+      2440
+    ]
+  },
+  {
+    "name": "FdiI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "FdiII",
+    "sequence": "TGCGCA",
+    "frequency": 2,
+    "locations": [
+      256,
+      1919
+    ]
+  },
+  {
+    "name": "FgoI",
+    "sequence": "CTAG",
+    "frequency": 4,
+    "locations": [
+      424,
+      1301,
+      1554,
+      1889
+    ]
+  },
+  {
+    "name": "FmuI",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "Fnu4HI",
+    "sequence": "GCNGC",
+    "frequency": 19,
+    "locations": [
+      41,
+      150,
+      254,
+      327,
+      630,
+      711,
+      729,
+      732,
+      850,
+      1005,
+      1148,
+      1213,
+      1216,
+      1422,
+      1750,
+      2089,
+      2116,
+      2211,
+      2440
+    ]
+  },
+  {
+    "name": "FnuAI",
+    "sequence": "GANTC",
+    "frequency": 6,
+    "locations": [
+      427,
+      641,
+      706,
+      781,
+      1177,
+      1694
+    ]
+  },
+  {
+    "name": "FnuCI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "FnuDI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "FnuDII",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "FnuDIII",
+    "sequence": "GCGC",
+    "frequency": 17,
+    "locations": [
+      3,
+      106,
+      236,
+      257,
+      588,
+      653,
+      681,
+      714,
+      984,
+      1051,
+      1151,
+      1325,
+      1434,
+      1827,
+      1920,
+      2257,
+      2589
+    ]
+  },
+  {
+    "name": "FnuEI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "FokI",
+    "sequence": "GGATG",
+    "frequency": 5,
+    "locations": [
+      77,
+      321,
+      1679,
+      1860,
+      2147
+    ]
+  },
+  {
+    "name": "FriOI",
+    "sequence": "GRGCYC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "FsiI",
+    "sequence": "RAATTY",
+    "frequency": 1,
+    "locations": [
+      396
+    ]
+  },
+  {
+    "name": "Fsp1604I",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "Fsp4HI",
+    "sequence": "GCNGC",
+    "frequency": 19,
+    "locations": [
+      41,
+      150,
+      254,
+      327,
+      630,
+      711,
+      729,
+      732,
+      850,
+      1005,
+      1148,
+      1213,
+      1216,
+      1422,
+      1750,
+      2089,
+      2116,
+      2211,
+      2440
+    ]
+  },
+  {
+    "name": "FspBI",
+    "sequence": "CTAG",
+    "frequency": 4,
+    "locations": [
+      424,
+      1301,
+      1554,
+      1889
+    ]
+  },
+  {
+    "name": "FspI",
+    "sequence": "TGCGCA",
+    "frequency": 2,
+    "locations": [
+      256,
+      1919
+    ]
+  },
+  {
+    "name": "FspMSI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "FssI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "FunII",
+    "sequence": "GAATTC",
+    "frequency": 1,
+    "locations": [
+      396
+    ]
+  },
+  {
+    "name": "GdiII",
+    "sequence": "CGGCCR",
+    "frequency": 3,
+    "locations": [
+      388,
+      645,
+      2087
+    ]
+  },
+  {
+    "name": "GlaI",
+    "sequence": "GCGC",
+    "frequency": 17,
+    "locations": [
+      3,
+      106,
+      236,
+      257,
+      588,
+      653,
+      681,
+      714,
+      984,
+      1051,
+      1151,
+      1325,
+      1434,
+      1827,
+      1920,
+      2257,
+      2589
+    ]
+  },
+  {
+    "name": "GluI",
+    "sequence": "GCNGC",
+    "frequency": 19,
+    "locations": [
+      41,
+      150,
+      254,
+      327,
+      630,
+      711,
+      729,
+      732,
+      850,
+      1005,
+      1148,
+      1213,
+      1216,
+      1422,
+      1750,
+      2089,
+      2116,
+      2211,
+      2440
+    ]
+  },
+  {
+    "name": "GsaI",
+    "sequence": "CCCAGC",
+    "frequency": 1,
+    "locations": [
+      1110
+    ]
+  },
+  {
+    "name": "GstI",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "GsuI",
+    "sequence": "CTGGAG",
+    "frequency": 1,
+    "locations": [
+      1784
+    ]
+  },
+  {
+    "name": "HacI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "HaeI",
+    "sequence": "WGGCCW",
+    "frequency": 3,
+    "locations": [
+      819,
+      830,
+      1282
+    ]
+  },
+  {
+    "name": "HaeII",
+    "sequence": "RGCGCY",
+    "frequency": 3,
+    "locations": [
+      235,
+      680,
+      1050
+    ]
+  },
+  {
+    "name": "HaeIII",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "HaeIV",
+    "sequence": "GAYNNNNNRTC",
+    "frequency": 1,
+    "locations": [
+      1694
+    ]
+  },
+  {
+    "name": "HalI",
+    "sequence": "GAATTC",
+    "frequency": 1,
+    "locations": [
+      396
+    ]
+  },
+  {
+    "name": "HalII",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "HapII",
+    "sequence": "CCGG",
+    "frequency": 13,
+    "locations": [
+      48,
+      82,
+      413,
+      524,
+      1013,
+      1160,
+      1186,
+      1376,
+      1780,
+      1814,
+      1881,
+      1991,
+      2233
+    ]
+  },
+  {
+    "name": "HgaI",
+    "sequence": "GACGC",
+    "frequency": 4,
+    "locations": [
+      908,
+      1486,
+      108,
+      2236
+    ]
+  },
+  {
+    "name": "HgiAI",
+    "sequence": "GWGCWC",
+    "frequency": 5,
+    "locations": [
+      177,
+      402,
+      1120,
+      2281,
+      2366
+    ]
+  },
+  {
+    "name": "HgiBI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "HgiCI",
+    "sequence": "GGYRCC",
+    "frequency": 4,
+    "locations": [
+      235,
+      408,
+      550,
+      1647
+    ]
+  },
+  {
+    "name": "HgiCII",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "HgiCIII",
+    "sequence": "GTCGAC",
+    "frequency": 1,
+    "locations": [
+      429
+    ]
+  },
+  {
+    "name": "HgiDI",
+    "sequence": "GRCGYC",
+    "frequency": 3,
+    "locations": [
+      235,
+      2235,
+      2617
+    ]
+  },
+  {
+    "name": "HgiDII",
+    "sequence": "GTCGAC",
+    "frequency": 1,
+    "locations": [
+      429
+    ]
+  },
+  {
+    "name": "HgiEI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "HgiGI",
+    "sequence": "GRCGYC",
+    "frequency": 3,
+    "locations": [
+      235,
+      2235,
+      2617
+    ]
+  },
+  {
+    "name": "HgiHI",
+    "sequence": "GGYRCC",
+    "frequency": 4,
+    "locations": [
+      235,
+      408,
+      550,
+      1647
+    ]
+  },
+  {
+    "name": "HgiHII",
+    "sequence": "GRCGYC",
+    "frequency": 3,
+    "locations": [
+      235,
+      2235,
+      2617
+    ]
+  },
+  {
+    "name": "HgiHIII",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "HgiI",
+    "sequence": "GRCGYC",
+    "frequency": 3,
+    "locations": [
+      235,
+      2235,
+      2617
+    ]
+  },
+  {
+    "name": "HgiJI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "HgiJII",
+    "sequence": "GRGCYC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "HgiS22I",
+    "sequence": "CCSGG",
+    "frequency": 7,
+    "locations": [
+      47,
+      82,
+      412,
+      413,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "HhaI",
+    "sequence": "GCGC",
+    "frequency": 17,
+    "locations": [
+      3,
+      106,
+      236,
+      257,
+      588,
+      653,
+      681,
+      714,
+      984,
+      1051,
+      1151,
+      1325,
+      1434,
+      1827,
+      1920,
+      2257,
+      2589
+    ]
+  },
+  {
+    "name": "HhaII",
+    "sequence": "GANTC",
+    "frequency": 6,
+    "locations": [
+      427,
+      641,
+      706,
+      781,
+      1177,
+      1694
+    ]
+  },
+  {
+    "name": "Hin1I",
+    "sequence": "GRCGYC",
+    "frequency": 3,
+    "locations": [
+      235,
+      2235,
+      2617
+    ]
+  },
+  {
+    "name": "Hin1II",
+    "sequence": "CATG",
+    "frequency": 11,
+    "locations": [
+      38,
+      442,
+      461,
+      807,
+      1527,
+      2018,
+      2028,
+      2106,
+      2142,
+      2535,
+      2640
+    ]
+  },
+  {
+    "name": "Hin2I",
+    "sequence": "CCGG",
+    "frequency": 13,
+    "locations": [
+      48,
+      82,
+      413,
+      524,
+      1013,
+      1160,
+      1186,
+      1376,
+      1780,
+      1814,
+      1881,
+      1991,
+      2233
+    ]
+  },
+  {
+    "name": "Hin4I",
+    "sequence": "GAYNNNNNVTC",
+    "frequency": 2,
+    "locations": [
+      1694,
+      1768
+    ]
+  },
+  {
+    "name": "Hin6I",
+    "sequence": "GCGC",
+    "frequency": 17,
+    "locations": [
+      3,
+      106,
+      236,
+      257,
+      588,
+      653,
+      681,
+      714,
+      984,
+      1051,
+      1151,
+      1325,
+      1434,
+      1827,
+      1920,
+      2257,
+      2589
+    ]
+  },
+  {
+    "name": "HinJCI",
+    "sequence": "GTYRAC",
+    "frequency": 1,
+    "locations": [
+      429
+    ]
+  },
+  {
+    "name": "HinP1I",
+    "sequence": "GCGC",
+    "frequency": 17,
+    "locations": [
+      3,
+      106,
+      236,
+      257,
+      588,
+      653,
+      681,
+      714,
+      984,
+      1051,
+      1151,
+      1325,
+      1434,
+      1827,
+      1920,
+      2257,
+      2589
+    ]
+  },
+  {
+    "name": "HincII",
+    "sequence": "GTYRAC",
+    "frequency": 1,
+    "locations": [
+      429
+    ]
+  },
+  {
+    "name": "HindII",
+    "sequence": "GTYRAC",
+    "frequency": 1,
+    "locations": [
+      429
+    ]
+  },
+  {
+    "name": "HindIII",
+    "sequence": "AAGCTT",
+    "frequency": 1,
+    "locations": [
+      447
+    ]
+  },
+  {
+    "name": "HinfI",
+    "sequence": "GANTC",
+    "frequency": 6,
+    "locations": [
+      427,
+      641,
+      706,
+      781,
+      1177,
+      1694
+    ]
+  },
+  {
+    "name": "HpaII",
+    "sequence": "CCGG",
+    "frequency": 13,
+    "locations": [
+      48,
+      82,
+      413,
+      524,
+      1013,
+      1160,
+      1186,
+      1376,
+      1780,
+      1814,
+      1881,
+      1991,
+      2233
+    ]
+  },
+  {
+    "name": "HphI",
+    "sequence": "GGTGA",
+    "frequency": 7,
+    "locations": [
+      12,
+      21,
+      2173,
+      2414,
+      1550,
+      1777,
+      2399
+    ]
+  },
+  {
+    "name": "Hpy166II",
+    "sequence": "GTNNAC",
+    "frequency": 5,
+    "locations": [
+      177,
+      429,
+      1120,
+      1608,
+      2366
+    ]
+  },
+  {
+    "name": "Hpy178III",
+    "sequence": "TCNNGA",
+    "frequency": 13,
+    "locations": [
+      369,
+      423,
+      610,
+      1039,
+      1173,
+      1271,
+      1369,
+      1452,
+      1526,
+      1785,
+      2534,
+      2639,
+      2669
+    ]
+  },
+  {
+    "name": "Hpy188I",
+    "sequence": "TCNGA",
+    "frequency": 10,
+    "locations": [
+      31,
+      156,
+      918,
+      996,
+      1349,
+      1483,
+      1618,
+      2064,
+      2075,
+      2195
+    ]
+  },
+  {
+    "name": "Hpy188III",
+    "sequence": "TCNNGA",
+    "frequency": 13,
+    "locations": [
+      369,
+      423,
+      610,
+      1039,
+      1173,
+      1271,
+      1369,
+      1452,
+      1526,
+      1785,
+      2534,
+      2639,
+      2669
+    ]
+  },
+  {
+    "name": "Hpy51I",
+    "sequence": "GTSAC",
+    "frequency": 4,
+    "locations": [
+      57,
+      368,
+      1956,
+      2167
+    ]
+  },
+  {
+    "name": "Hpy8I",
+    "sequence": "GTNNAC",
+    "frequency": 5,
+    "locations": [
+      177,
+      429,
+      1120,
+      1608,
+      2366
+    ]
+  },
+  {
+    "name": "Hpy99I",
+    "sequence": "CGWCG",
+    "frequency": 5,
+    "locations": [
+      372,
+      385,
+      907,
+      1701,
+      1964
+    ]
+  },
+  {
+    "name": "HpyAV",
+    "sequence": "CCTTC",
+    "frequency": 6,
+    "locations": [
+      1036,
+      1346,
+      2054,
+      270,
+      1817,
+      2429
+    ]
+  },
+  {
+    "name": "HpyBI",
+    "sequence": "GTAC",
+    "frequency": 3,
+    "locations": [
+      168,
+      409,
+      2178
+    ]
+  },
+  {
+    "name": "HpyBII",
+    "sequence": "GTNNAC",
+    "frequency": 5,
+    "locations": [
+      177,
+      429,
+      1120,
+      1608,
+      2366
+    ]
+  },
+  {
+    "name": "HpyC1I",
+    "sequence": "CCATC",
+    "frequency": 3,
+    "locations": [
+      1735,
+      1859,
+      2146
+    ]
+  },
+  {
+    "name": "HpyCH4I",
+    "sequence": "CATG",
+    "frequency": 11,
+    "locations": [
+      38,
+      442,
+      461,
+      807,
+      1527,
+      2018,
+      2028,
+      2106,
+      2142,
+      2535,
+      2640
+    ]
+  },
+  {
+    "name": "HpyCH4III",
+    "sequence": "ACNGT",
+    "frequency": 8,
+    "locations": [
+      19,
+      54,
+      262,
+      768,
+      839,
+      1309,
+      1622,
+      2137
+    ]
+  },
+  {
+    "name": "HpyCH4IV",
+    "sequence": "ACGT",
+    "frequency": 5,
+    "locations": [
+      374,
+      1509,
+      1925,
+      2298,
+      2618
+    ]
+  },
+  {
+    "name": "HpyCH4V",
+    "sequence": "TGCA",
+    "frequency": 13,
+    "locations": [
+      40,
+      178,
+      329,
+      436,
+      444,
+      632,
+      1121,
+      1417,
+      1752,
+      1842,
+      2035,
+      2123,
+      2367
+    ]
+  },
+  {
+    "name": "HpyF10VI",
+    "sequence": "GCNNNNNNNGC",
+    "frequency": 13,
+    "locations": [
+      179,
+      229,
+      236,
+      245,
+      275,
+      445,
+      544,
+      588,
+      672,
+      739,
+      853,
+      1425,
+      1813
+    ]
+  },
+  {
+    "name": "HpyF3I",
+    "sequence": "CTNAG",
+    "frequency": 6,
+    "locations": [
+      171,
+      1081,
+      1490,
+      1656,
+      2196,
+      2622
+    ]
+  },
+  {
+    "name": "HpyF44III",
+    "sequence": "TGCA",
+    "frequency": 13,
+    "locations": [
+      40,
+      178,
+      329,
+      436,
+      444,
+      632,
+      1121,
+      1417,
+      1752,
+      1842,
+      2035,
+      2123,
+      2367
+    ]
+  },
+  {
+    "name": "HsoI",
+    "sequence": "GCGC",
+    "frequency": 17,
+    "locations": [
+      3,
+      106,
+      236,
+      257,
+      588,
+      653,
+      681,
+      714,
+      984,
+      1051,
+      1151,
+      1325,
+      1434,
+      1827,
+      1920,
+      2257,
+      2589
+    ]
+  },
+  {
+    "name": "Hsp92I",
+    "sequence": "GRCGYC",
+    "frequency": 3,
+    "locations": [
+      235,
+      2235,
+      2617
+    ]
+  },
+  {
+    "name": "Hsp92II",
+    "sequence": "CATG",
+    "frequency": 11,
+    "locations": [
+      38,
+      442,
+      461,
+      807,
+      1527,
+      2018,
+      2028,
+      2106,
+      2142,
+      2535,
+      2640
+    ]
+  },
+  {
+    "name": "HspAI",
+    "sequence": "GCGC",
+    "frequency": 17,
+    "locations": [
+      3,
+      106,
+      236,
+      257,
+      588,
+      653,
+      681,
+      714,
+      984,
+      1051,
+      1151,
+      1325,
+      1434,
+      1827,
+      1920,
+      2257,
+      2589
+    ]
+  },
+  {
+    "name": "HsuI",
+    "sequence": "AAGCTT",
+    "frequency": 1,
+    "locations": [
+      447
+    ]
+  },
+  {
+    "name": "ItaI",
+    "sequence": "GCNGC",
+    "frequency": 19,
+    "locations": [
+      41,
+      150,
+      254,
+      327,
+      630,
+      711,
+      729,
+      732,
+      850,
+      1005,
+      1148,
+      1213,
+      1216,
+      1422,
+      1750,
+      2089,
+      2116,
+      2211,
+      2440
+    ]
+  },
+  {
+    "name": "KasI",
+    "sequence": "GGCGCC",
+    "frequency": 1,
+    "locations": [
+      235
+    ]
+  },
+  {
+    "name": "Kaz48kI",
+    "sequence": "RGGNCCY",
+    "frequency": 1,
+    "locations": [
+      2674
+    ]
+  },
+  {
+    "name": "KoxII",
+    "sequence": "GRGCYC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "Kpn2kI",
+    "sequence": "CCNGG",
+    "frequency": 12,
+    "locations": [
+      47,
+      82,
+      354,
+      412,
+      413,
+      545,
+      833,
+      954,
+      967,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "Kpn49kI",
+    "sequence": "GAATTC",
+    "frequency": 1,
+    "locations": [
+      396
+    ]
+  },
+  {
+    "name": "Kpn49kII",
+    "sequence": "CCSGG",
+    "frequency": 7,
+    "locations": [
+      47,
+      82,
+      412,
+      413,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "KpnI",
+    "sequence": "GGTACC",
+    "frequency": 1,
+    "locations": [
+      408
+    ]
+  },
+  {
+    "name": "Ksp632I",
+    "sequence": "CTCTTC",
+    "frequency": 3,
+    "locations": [
+      290,
+      684,
+      2488
+    ]
+  },
+  {
+    "name": "Kzo49I",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "Kzo9I",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "LguI",
+    "sequence": "GCTCTTCNNNN",
+    "frequency": 1,
+    "locations": [
+      683
+    ]
+  },
+  {
+    "name": "LlaAI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "LlaBI",
+    "sequence": "CTRYAG",
+    "frequency": 4,
+    "locations": [
+      435,
+      1071,
+      1262,
+      1940
+    ]
+  },
+  {
+    "name": "LlaCI",
+    "sequence": "AAGCTT",
+    "frequency": 1,
+    "locations": [
+      447
+    ]
+  },
+  {
+    "name": "LpnI",
+    "sequence": "RGCGCY",
+    "frequency": 3,
+    "locations": [
+      235,
+      680,
+      1050
+    ]
+  },
+  {
+    "name": "Lsp1109I",
+    "sequence": "GCAGC(N)8(N)4",
+    "frequency": 5,
+    "locations": [
+      41,
+      1213,
+      1216,
+      1422,
+      2116
+    ]
+  },
+  {
+    "name": "LweI",
+    "sequence": "GCATC",
+    "frequency": 8,
+    "locations": [
+      153,
+      229,
+      894,
+      1946,
+      2386,
+      78,
+      208,
+      2156
+    ]
+  },
+  {
+    "name": "MaeI",
+    "sequence": "CTAG",
+    "frequency": 4,
+    "locations": [
+      424,
+      1301,
+      1554,
+      1889
+    ]
+  },
+  {
+    "name": "MaeII",
+    "sequence": "ACGT",
+    "frequency": 5,
+    "locations": [
+      374,
+      1509,
+      1925,
+      2298,
+      2618
+    ]
+  },
+  {
+    "name": "MaeIII",
+    "sequence": "GTNAC",
+    "frequency": 11,
+    "locations": [
+      57,
+      348,
+      368,
+      1163,
+      1226,
+      1342,
+      1625,
+      1956,
+      2014,
+      2167,
+      2355
+    ]
+  },
+  {
+    "name": "MaeK81II",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "MalI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "MbiI",
+    "sequence": "CCGCTC",
+    "frequency": 3,
+    "locations": [
+      496,
+      737,
+      2538
+    ]
+  },
+  {
+    "name": "MboI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "MboII",
+    "sequence": "GAAGA",
+    "frequency": 8,
+    "locations": [
+      1304,
+      1456,
+      291,
+      685,
+      1547,
+      2302,
+      2380,
+      2489
+    ]
+  },
+  {
+    "name": "MchAII",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "MchI",
+    "sequence": "GGCGCC",
+    "frequency": 1,
+    "locations": [
+      235
+    ]
+  },
+  {
+    "name": "McrI",
+    "sequence": "CGRYCG",
+    "frequency": 5,
+    "locations": [
+      276,
+      719,
+      1143,
+      2066,
+      2215
+    ]
+  },
+  {
+    "name": "MflI",
+    "sequence": "RGATCY",
+    "frequency": 7,
+    "locations": [
+      417,
+      1447,
+      1458,
+      1544,
+      1556,
+      2324,
+      2341
+    ]
+  },
+  {
+    "name": "MfoAI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "Mgl14481I",
+    "sequence": "CCSGG",
+    "frequency": 7,
+    "locations": [
+      47,
+      82,
+      412,
+      413,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "MgoI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "MhaAI",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "MhlI",
+    "sequence": "GDGCHC",
+    "frequency": 5,
+    "locations": [
+      177,
+      402,
+      1120,
+      2281,
+      2366
+    ]
+  },
+  {
+    "name": "MkrAI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "MltI",
+    "sequence": "AGCT",
+    "frequency": 16,
+    "locations": [
+      43,
+      62,
+      307,
+      403,
+      448,
+      470,
+      565,
+      629,
+      747,
+      973,
+      1063,
+      1109,
+      1366,
+      1887,
+      1987,
+      2050
+    ]
+  },
+  {
+    "name": "Mlu23I",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "MluCI",
+    "sequence": "AATT",
+    "frequency": 7,
+    "locations": [
+      397,
+      487,
+      504,
+      579,
+      1567,
+      1873,
+      2128
+    ]
+  },
+  {
+    "name": "Mly113I",
+    "sequence": "GGCGCC",
+    "frequency": 1,
+    "locations": [
+      235
+    ]
+  },
+  {
+    "name": "MlyI",
+    "sequence": "GAGTC",
+    "frequency": 4,
+    "locations": [
+      427,
+      1177,
+      706,
+      1694
+    ]
+  },
+  {
+    "name": "MmeI",
+    "sequence": "TCCRAC",
+    "frequency": 2,
+    "locations": [
+      996,
+      1180
+    ]
+  },
+  {
+    "name": "MnlI",
+    "sequence": "CCTC",
+    "frequency": 13,
+    "locations": [
+      29,
+      289,
+      421,
+      695,
+      978,
+      1856,
+      2062,
+      662,
+      921,
+      1245,
+      1645,
+      1726,
+      2673
+    ]
+  },
+  {
+    "name": "MnoI",
+    "sequence": "CCGG",
+    "frequency": 13,
+    "locations": [
+      48,
+      82,
+      413,
+      524,
+      1013,
+      1160,
+      1186,
+      1376,
+      1780,
+      1814,
+      1881,
+      1991,
+      2233
+    ]
+  },
+  {
+    "name": "MroXI",
+    "sequence": "GAANNNNTTC",
+    "frequency": 1,
+    "locations": [
+      2294
+    ]
+  },
+  {
+    "name": "MseI",
+    "sequence": "TTAA",
+    "frequency": 13,
+    "locations": [
+      142,
+      339,
+      577,
+      636,
+      1512,
+      1564,
+      1569,
+      1583,
+      1636,
+      1871,
+      1910,
+      2275,
+      2647
+    ]
+  },
+  {
+    "name": "MslI",
+    "sequence": "CAYNNNNRTG",
+    "frequency": 3,
+    "locations": [
+      1947,
+      2106,
+      2465
+    ]
+  },
+  {
+    "name": "Msp17I",
+    "sequence": "GRCGYC",
+    "frequency": 3,
+    "locations": [
+      235,
+      2235,
+      2617
+    ]
+  },
+  {
+    "name": "Msp67I",
+    "sequence": "CCNGG",
+    "frequency": 12,
+    "locations": [
+      47,
+      82,
+      354,
+      412,
+      413,
+      545,
+      833,
+      954,
+      967,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "MspA1I",
+    "sequence": "CMGCKG",
+    "frequency": 6,
+    "locations": [
+      112,
+      306,
+      628,
+      1146,
+      1391,
+      2332
+    ]
+  },
+  {
+    "name": "MspB4I",
+    "sequence": "GGYRCC",
+    "frequency": 4,
+    "locations": [
+      235,
+      408,
+      550,
+      1647
+    ]
+  },
+  {
+    "name": "MspI",
+    "sequence": "CCGG",
+    "frequency": 13,
+    "locations": [
+      48,
+      82,
+      413,
+      524,
+      1013,
+      1160,
+      1186,
+      1376,
+      1780,
+      1814,
+      1881,
+      1991,
+      2233
+    ]
+  },
+  {
+    "name": "MspR9I",
+    "sequence": "CCNGG",
+    "frequency": 12,
+    "locations": [
+      47,
+      82,
+      354,
+      412,
+      413,
+      545,
+      833,
+      954,
+      967,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "MspV281I",
+    "sequence": "GWGCWC",
+    "frequency": 5,
+    "locations": [
+      177,
+      402,
+      1120,
+      2281,
+      2366
+    ]
+  },
+  {
+    "name": "MstI",
+    "sequence": "TGCGCA",
+    "frequency": 2,
+    "locations": [
+      256,
+      1919
+    ]
+  },
+  {
+    "name": "MthZI",
+    "sequence": "CTAG",
+    "frequency": 4,
+    "locations": [
+      424,
+      1301,
+      1554,
+      1889
+    ]
+  },
+  {
+    "name": "MvaI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "MvnI",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "MvrI",
+    "sequence": "CGATCG",
+    "frequency": 2,
+    "locations": [
+      276,
+      2066
+    ]
+  },
+  {
+    "name": "MwoI",
+    "sequence": "GCNNNNNNNGC",
+    "frequency": 13,
+    "locations": [
+      179,
+      229,
+      236,
+      245,
+      275,
+      445,
+      544,
+      588,
+      672,
+      739,
+      853,
+      1425,
+      1813
+    ]
+  },
+  {
+    "name": "MxaI",
+    "sequence": "GAGCTC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "NarI",
+    "sequence": "GGCGCC",
+    "frequency": 1,
+    "locations": [
+      235
+    ]
+  },
+  {
+    "name": "NblI",
+    "sequence": "CGATCG",
+    "frequency": 2,
+    "locations": [
+      276,
+      2066
+    ]
+  },
+  {
+    "name": "NciI",
+    "sequence": "CCSGG",
+    "frequency": 7,
+    "locations": [
+      47,
+      82,
+      412,
+      413,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "NcuI",
+    "sequence": "GAAGA",
+    "frequency": 8,
+    "locations": [
+      1304,
+      1456,
+      291,
+      685,
+      1547,
+      2302,
+      2380,
+      2489
+    ]
+  },
+  {
+    "name": "NdaI",
+    "sequence": "GGCGCC",
+    "frequency": 1,
+    "locations": [
+      235
+    ]
+  },
+  {
+    "name": "NdeI",
+    "sequence": "CATATG",
+    "frequency": 1,
+    "locations": [
+      183
+    ]
+  },
+  {
+    "name": "NdeII",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "NgoPII",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "NlaII",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "NlaIII",
+    "sequence": "CATG",
+    "frequency": 11,
+    "locations": [
+      38,
+      442,
+      461,
+      807,
+      1527,
+      2018,
+      2028,
+      2106,
+      2142,
+      2535,
+      2640
+    ]
+  },
+  {
+    "name": "NlaIV",
+    "sequence": "GGNNCC",
+    "frequency": 11,
+    "locations": [
+      235,
+      408,
+      417,
+      550,
+      836,
+      875,
+      1647,
+      1741,
+      1782,
+      1993,
+      2583
+    ]
+  },
+  {
+    "name": "Nli3877I",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "NmeAIII",
+    "sequence": "GCCGAG",
+    "frequency": 1,
+    "locations": [
+      1822
+    ]
+  },
+  {
+    "name": "NmeCI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "NmeRI",
+    "sequence": "CAGCTG",
+    "frequency": 2,
+    "locations": [
+      306,
+      628
+    ]
+  },
+  {
+    "name": "NmuCI",
+    "sequence": "GTSAC",
+    "frequency": 4,
+    "locations": [
+      57,
+      368,
+      1956,
+      2167
+    ]
+  },
+  {
+    "name": "NopI",
+    "sequence": "GTCGAC",
+    "frequency": 1,
+    "locations": [
+      429
+    ]
+  },
+  {
+    "name": "NphI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "NruGI",
+    "sequence": "GACNNNNNGTC",
+    "frequency": 1,
+    "locations": [
+      1694
+    ]
+  },
+  {
+    "name": "NsbI",
+    "sequence": "TGCGCA",
+    "frequency": 2,
+    "locations": [
+      256,
+      1919
+    ]
+  },
+  {
+    "name": "Nsp29132II",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "Nsp7121I",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "NspBII",
+    "sequence": "CMGCKG",
+    "frequency": 6,
+    "locations": [
+      112,
+      306,
+      628,
+      1146,
+      1391,
+      2332
+    ]
+  },
+  {
+    "name": "NspHI",
+    "sequence": "RCATGY",
+    "frequency": 3,
+    "locations": [
+      37,
+      441,
+      806
+    ]
+  },
+  {
+    "name": "NspI",
+    "sequence": "RCATGY",
+    "frequency": 3,
+    "locations": [
+      37,
+      441,
+      806
+    ]
+  },
+  {
+    "name": "NspII",
+    "sequence": "GDGCHC",
+    "frequency": 5,
+    "locations": [
+      177,
+      402,
+      1120,
+      2281,
+      2366
+    ]
+  },
+  {
+    "name": "NspIII",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "NspIV",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "NspLKI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "NspSAI",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "NspSAIV",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "NunII",
+    "sequence": "GGCGCC",
+    "frequency": 1,
+    "locations": [
+      235
+    ]
+  },
+  {
+    "name": "OfoI",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "OkrAI",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "Pac25I",
+    "sequence": "CCCGGG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "Pae17kI",
+    "sequence": "CAGCTG",
+    "frequency": 2,
+    "locations": [
+      306,
+      628
+    ]
+  },
+  {
+    "name": "PaeBI",
+    "sequence": "CCCGGG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "PaeHI",
+    "sequence": "GRGCYC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "PaeI",
+    "sequence": "GCATGC",
+    "frequency": 1,
+    "locations": [
+      441
+    ]
+  },
+  {
+    "name": "PaePI",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "PagI",
+    "sequence": "TCATGA",
+    "frequency": 3,
+    "locations": [
+      1526,
+      2534,
+      2639
+    ]
+  },
+  {
+    "name": "PalI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "PamI",
+    "sequence": "TGCGCA",
+    "frequency": 2,
+    "locations": [
+      256,
+      1919
+    ]
+  },
+  {
+    "name": "PamII",
+    "sequence": "GRCGYC",
+    "frequency": 3,
+    "locations": [
+      235,
+      2235,
+      2617
+    ]
+  },
+  {
+    "name": "PauAI",
+    "sequence": "RCATGY",
+    "frequency": 3,
+    "locations": [
+      37,
+      441,
+      806
+    ]
+  },
+  {
+    "name": "PauAII",
+    "sequence": "TTTAAA",
+    "frequency": 3,
+    "locations": [
+      1563,
+      1582,
+      2274
+    ]
+  },
+  {
+    "name": "PciI",
+    "sequence": "ACATGT",
+    "frequency": 1,
+    "locations": [
+      806
+    ]
+  },
+  {
+    "name": "PciSI",
+    "sequence": "GCTCTTC",
+    "frequency": 1,
+    "locations": [
+      683
+    ]
+  },
+  {
+    "name": "Pde12I",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "Pde133I",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "Pde137I",
+    "sequence": "CCGG",
+    "frequency": 13,
+    "locations": [
+      48,
+      82,
+      413,
+      524,
+      1013,
+      1160,
+      1186,
+      1376,
+      1780,
+      1814,
+      1881,
+      1991,
+      2233
+    ]
+  },
+  {
+    "name": "PdmI",
+    "sequence": "GAANNNNTTC",
+    "frequency": 1,
+    "locations": [
+      2294
+    ]
+  },
+  {
+    "name": "PfaAI",
+    "sequence": "GGYRCC",
+    "frequency": 4,
+    "locations": [
+      235,
+      408,
+      550,
+      1647
+    ]
+  },
+  {
+    "name": "PfaAII",
+    "sequence": "CATATG",
+    "frequency": 1,
+    "locations": [
+      183
+    ]
+  },
+  {
+    "name": "PfaAIII",
+    "sequence": "GCATGC",
+    "frequency": 1,
+    "locations": [
+      441
+    ]
+  },
+  {
+    "name": "PfeI",
+    "sequence": "GAWTC",
+    "frequency": 2,
+    "locations": [
+      641,
+      781
+    ]
+  },
+  {
+    "name": "Pfl21I",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "Pfl8I",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "PflKI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "PfoI",
+    "sequence": "TCCNGGA",
+    "frequency": 1,
+    "locations": [
+      46
+    ]
+  },
+  {
+    "name": "PhaI",
+    "sequence": "GCATC",
+    "frequency": 8,
+    "locations": [
+      153,
+      229,
+      894,
+      1946,
+      2386,
+      78,
+      208,
+      2156
+    ]
+  },
+  {
+    "name": "PhoI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "PlaAI",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "PlaAII",
+    "sequence": "GTAC",
+    "frequency": 3,
+    "locations": [
+      168,
+      409,
+      2178
+    ]
+  },
+  {
+    "name": "PlaI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "Ple19I",
+    "sequence": "CGATCG",
+    "frequency": 2,
+    "locations": [
+      276,
+      2066
+    ]
+  },
+  {
+    "name": "PleI",
+    "sequence": "GAGTC",
+    "frequency": 4,
+    "locations": [
+      427,
+      1177,
+      706,
+      1694
+    ]
+  },
+  {
+    "name": "PluTI",
+    "sequence": "GGCGCC",
+    "frequency": 1,
+    "locations": [
+      235
+    ]
+  },
+  {
+    "name": "PpaAII",
+    "sequence": "TCGA",
+    "frequency": 4,
+    "locations": [
+      400,
+      430,
+      906,
+      2350
+    ]
+  },
+  {
+    "name": "PpiI",
+    "sequence": "GAACNNNNNCTC",
+    "frequency": 2,
+    "locations": [
+      1497,
+      2340
+    ]
+  },
+  {
+    "name": "PpsI",
+    "sequence": "GAGTC",
+    "frequency": 4,
+    "locations": [
+      427,
+      1177,
+      706,
+      1694
+    ]
+  },
+  {
+    "name": "Ppu111I",
+    "sequence": "GAATTC",
+    "frequency": 1,
+    "locations": [
+      396
+    ]
+  },
+  {
+    "name": "PscI",
+    "sequence": "ACATGT",
+    "frequency": 1,
+    "locations": [
+      806
+    ]
+  },
+  {
+    "name": "PshBI",
+    "sequence": "ATTAAT",
+    "frequency": 3,
+    "locations": [
+      576,
+      635,
+      1870
+    ]
+  },
+  {
+    "name": "Psp03I",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "Psp124BI",
+    "sequence": "GAGCTC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "Psp1406I",
+    "sequence": "AACGTT",
+    "frequency": 2,
+    "locations": [
+      1924,
+      2297
+    ]
+  },
+  {
+    "name": "Psp23I",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "Psp6I",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "PspAI",
+    "sequence": "CCCGGG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "PspALI",
+    "sequence": "CCCGGG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "PspFI",
+    "sequence": "CCCAGC",
+    "frequency": 1,
+    "locations": [
+      1110
+    ]
+  },
+  {
+    "name": "PspGI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "PspN4I",
+    "sequence": "GGNNCC",
+    "frequency": 11,
+    "locations": [
+      235,
+      408,
+      417,
+      550,
+      836,
+      875,
+      1647,
+      1741,
+      1782,
+      1993,
+      2583
+    ]
+  },
+  {
+    "name": "PspPI",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "PssI",
+    "sequence": "RGGNCCY",
+    "frequency": 1,
+    "locations": [
+      2674
+    ]
+  },
+  {
+    "name": "PstI",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "Psu161I",
+    "sequence": "CGATCG",
+    "frequency": 2,
+    "locations": [
+      276,
+      2066
+    ]
+  },
+  {
+    "name": "PsuI",
+    "sequence": "RGATCY",
+    "frequency": 7,
+    "locations": [
+      417,
+      1447,
+      1458,
+      1544,
+      1556,
+      2324,
+      2341
+    ]
+  },
+  {
+    "name": "Pun14627I",
+    "sequence": "TGCGCA",
+    "frequency": 2,
+    "locations": [
+      256,
+      1919
+    ]
+  },
+  {
+    "name": "Pun14627II",
+    "sequence": "CAGCTG",
+    "frequency": 2,
+    "locations": [
+      306,
+      628
+    ]
+  },
+  {
+    "name": "PunAI",
+    "sequence": "CYCGRG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "PunAII",
+    "sequence": "RCATGY",
+    "frequency": 3,
+    "locations": [
+      37,
+      441,
+      806
+    ]
+  },
+  {
+    "name": "Pvu84II",
+    "sequence": "CAGCTG",
+    "frequency": 2,
+    "locations": [
+      306,
+      628
+    ]
+  },
+  {
+    "name": "PvuI",
+    "sequence": "CGATCG",
+    "frequency": 2,
+    "locations": [
+      276,
+      2066
+    ]
+  },
+  {
+    "name": "PvuII",
+    "sequence": "CAGCTG",
+    "frequency": 2,
+    "locations": [
+      306,
+      628
+    ]
+  },
+  {
+    "name": "RalF40I",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "RcaI",
+    "sequence": "TCATGA",
+    "frequency": 3,
+    "locations": [
+      1526,
+      2534,
+      2639
+    ]
+  },
+  {
+    "name": "RflFI",
+    "sequence": "GTCGAC",
+    "frequency": 1,
+    "locations": [
+      429
+    ]
+  },
+  {
+    "name": "RflFII",
+    "sequence": "AGTACT",
+    "frequency": 1,
+    "locations": [
+      2177
+    ]
+  },
+  {
+    "name": "RmaI",
+    "sequence": "CTAG",
+    "frequency": 4,
+    "locations": [
+      424,
+      1301,
+      1554,
+      1889
+    ]
+  },
+  {
+    "name": "RsaI",
+    "sequence": "GTAC",
+    "frequency": 3,
+    "locations": [
+      168,
+      409,
+      2178
+    ]
+  },
+  {
+    "name": "RsaNI",
+    "sequence": "GTAC",
+    "frequency": 3,
+    "locations": [
+      168,
+      409,
+      2178
+    ]
+  },
+  {
+    "name": "RseI",
+    "sequence": "CAYNNNNRTG",
+    "frequency": 3,
+    "locations": [
+      1947,
+      2106,
+      2465
+    ]
+  },
+  {
+    "name": "RshI",
+    "sequence": "CGATCG",
+    "frequency": 2,
+    "locations": [
+      276,
+      2066
+    ]
+  },
+  {
+    "name": "RspLKI",
+    "sequence": "GCATGC",
+    "frequency": 1,
+    "locations": [
+      441
+    ]
+  },
+  {
+    "name": "RspLKII",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "RspXI",
+    "sequence": "TCATGA",
+    "frequency": 3,
+    "locations": [
+      1526,
+      2534,
+      2639
+    ]
+  },
+  {
+    "name": "RsrI",
+    "sequence": "GAATTC",
+    "frequency": 1,
+    "locations": [
+      396
+    ]
+  },
+  {
+    "name": "Rtr63I",
+    "sequence": "GTCGAC",
+    "frequency": 1,
+    "locations": [
+      429
+    ]
+  },
+  {
+    "name": "RtrI",
+    "sequence": "GTCGAC",
+    "frequency": 1,
+    "locations": [
+      429
+    ]
+  },
+  {
+    "name": "SacI",
+    "sequence": "GAGCTC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "SacNI",
+    "sequence": "GRGCYC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "SalI",
+    "sequence": "GTCGAC",
+    "frequency": 1,
+    "locations": [
+      429
+    ]
+  },
+  {
+    "name": "SalPI",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "SapI",
+    "sequence": "GCTCTTC",
+    "frequency": 1,
+    "locations": [
+      683
+    ]
+  },
+  {
+    "name": "SatI",
+    "sequence": "GCNGC",
+    "frequency": 19,
+    "locations": [
+      41,
+      150,
+      254,
+      327,
+      630,
+      711,
+      729,
+      732,
+      850,
+      1005,
+      1148,
+      1213,
+      1216,
+      1422,
+      1750,
+      2089,
+      2116,
+      2211,
+      2440
+    ]
+  },
+  {
+    "name": "Sau3AI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "Sau96I",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "SauMI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "SbfI",
+    "sequence": "CCTGCAGG",
+    "frequency": 1,
+    "locations": [
+      434
+    ]
+  },
+  {
+    "name": "SbvI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "ScaI",
+    "sequence": "AGTACT",
+    "frequency": 1,
+    "locations": [
+      2177
+    ]
+  },
+  {
+    "name": "SchI",
+    "sequence": "GAGTC",
+    "frequency": 4,
+    "locations": [
+      427,
+      1177,
+      706,
+      1694
+    ]
+  },
+  {
+    "name": "SciNI",
+    "sequence": "GCGC",
+    "frequency": 17,
+    "locations": [
+      3,
+      106,
+      236,
+      257,
+      588,
+      653,
+      681,
+      714,
+      984,
+      1051,
+      1151,
+      1325,
+      1434,
+      1827,
+      1920,
+      2257,
+      2589
+    ]
+  },
+  {
+    "name": "ScrFI",
+    "sequence": "CCNGG",
+    "frequency": 12,
+    "locations": [
+      47,
+      82,
+      354,
+      412,
+      413,
+      545,
+      833,
+      954,
+      967,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "SdaI",
+    "sequence": "CCTGCAGG",
+    "frequency": 1,
+    "locations": [
+      434
+    ]
+  },
+  {
+    "name": "SduI",
+    "sequence": "GDGCHC",
+    "frequency": 5,
+    "locations": [
+      177,
+      402,
+      1120,
+      2281,
+      2366
+    ]
+  },
+  {
+    "name": "SecI",
+    "sequence": "CCNNGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      412,
+      413,
+      545,
+      966
+    ]
+  },
+  {
+    "name": "SelI",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "SetI",
+    "sequence": "ASST",
+    "frequency": 34,
+    "locations": [
+      28,
+      43,
+      62,
+      307,
+      374,
+      403,
+      433,
+      448,
+      470,
+      565,
+      617,
+      629,
+      747,
+      922,
+      973,
+      1019,
+      1063,
+      1075,
+      1094,
+      1109,
+      1246,
+      1345,
+      1366,
+      1509,
+      1552,
+      1650,
+      1887,
+      1925,
+      1987,
+      2050,
+      2298,
+      2613,
+      2618,
+      2650
+    ]
+  },
+  {
+    "name": "SfaI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "SfaNI",
+    "sequence": "GCATC",
+    "frequency": 8,
+    "locations": [
+      153,
+      229,
+      894,
+      1946,
+      2386,
+      78,
+      208,
+      2156
+    ]
+  },
+  {
+    "name": "SfcI",
+    "sequence": "CTRYAG",
+    "frequency": 4,
+    "locations": [
+      435,
+      1071,
+      1262,
+      1940
+    ]
+  },
+  {
+    "name": "SfeI",
+    "sequence": "CTRYAG",
+    "frequency": 4,
+    "locations": [
+      435,
+      1071,
+      1262,
+      1940
+    ]
+  },
+  {
+    "name": "SflI",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "SfoI",
+    "sequence": "GGCGCC",
+    "frequency": 1,
+    "locations": [
+      235
+    ]
+  },
+  {
+    "name": "SimI",
+    "sequence": "GGGTC",
+    "frequency": 3,
+    "locations": [
+      1480,
+      999,
+      1768
+    ]
+  },
+  {
+    "name": "SinI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "SleI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "SmaI",
+    "sequence": "CCCGGG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "SmiMI",
+    "sequence": "CAYNNNNRTG",
+    "frequency": 3,
+    "locations": [
+      1947,
+      2106,
+      2465
+    ]
+  },
+  {
+    "name": "SmlI",
+    "sequence": "CTYRAG",
+    "frequency": 4,
+    "locations": [
+      912,
+      1174,
+      1451,
+      2319
+    ]
+  },
+  {
+    "name": "SmoI",
+    "sequence": "CTYRAG",
+    "frequency": 4,
+    "locations": [
+      912,
+      1174,
+      1451,
+      2319
+    ]
+  },
+  {
+    "name": "SmuEI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "SmuI",
+    "sequence": "CCCGC",
+    "frequency": 5,
+    "locations": [
+      598,
+      114,
+      124,
+      284,
+      655
+    ]
+  },
+  {
+    "name": "SniI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "SnoI",
+    "sequence": "GTGCAC",
+    "frequency": 3,
+    "locations": [
+      177,
+      1120,
+      2366
+    ]
+  },
+  {
+    "name": "SolI",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "SpaHI",
+    "sequence": "GCATGC",
+    "frequency": 1,
+    "locations": [
+      441
+    ]
+  },
+  {
+    "name": "SphI",
+    "sequence": "GCATGC",
+    "frequency": 1,
+    "locations": [
+      441
+    ]
+  },
+  {
+    "name": "Srl32DII",
+    "sequence": "GAATTC",
+    "frequency": 1,
+    "locations": [
+      396
+    ]
+  },
+  {
+    "name": "Srl55DI",
+    "sequence": "GAATTC",
+    "frequency": 1,
+    "locations": [
+      396
+    ]
+  },
+  {
+    "name": "Srl56DI",
+    "sequence": "CTRYAG",
+    "frequency": 4,
+    "locations": [
+      435,
+      1071,
+      1262,
+      1940
+    ]
+  },
+  {
+    "name": "Srl5DI",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "Sru4DI",
+    "sequence": "ATTAAT",
+    "frequency": 3,
+    "locations": [
+      576,
+      635,
+      1870
+    ]
+  },
+  {
+    "name": "SruI",
+    "sequence": "TTTAAA",
+    "frequency": 3,
+    "locations": [
+      1563,
+      1582,
+      2274
+    ]
+  },
+  {
+    "name": "SsbI",
+    "sequence": "AAGCTT",
+    "frequency": 1,
+    "locations": [
+      447
+    ]
+  },
+  {
+    "name": "SscL1I",
+    "sequence": "GANTC",
+    "frequency": 6,
+    "locations": [
+      427,
+      641,
+      706,
+      781,
+      1177,
+      1694
+    ]
+  },
+  {
+    "name": "Sse8387I",
+    "sequence": "CCTGCAGG",
+    "frequency": 1,
+    "locations": [
+      434
+    ]
+  },
+  {
+    "name": "Sse9I",
+    "sequence": "AATT",
+    "frequency": 7,
+    "locations": [
+      397,
+      487,
+      504,
+      579,
+      1567,
+      1873,
+      2128
+    ]
+  },
+  {
+    "name": "SseAI",
+    "sequence": "GGCGCC",
+    "frequency": 1,
+    "locations": [
+      235
+    ]
+  },
+  {
+    "name": "SsiAI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "SsiBI",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "SsiI",
+    "sequence": "CCGC",
+    "frequency": 34,
+    "locations": [
+      201,
+      227,
+      496,
+      599,
+      689,
+      851,
+      879,
+      1006,
+      1025,
+      1146,
+      1391,
+      1762,
+      1853,
+      2090,
+      2255,
+      2332,
+      2441,
+      2587,
+      75,
+      114,
+      124,
+      150,
+      188,
+      284,
+      655,
+      665,
+      732,
+      739,
+      760,
+      1256,
+      1400,
+      2044,
+      2211,
+      2540
+    ]
+  },
+  {
+    "name": "SslI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "SsoI",
+    "sequence": "GAATTC",
+    "frequency": 1,
+    "locations": [
+      396
+    ]
+  },
+  {
+    "name": "SsoII",
+    "sequence": "CCNGG",
+    "frequency": 12,
+    "locations": [
+      47,
+      82,
+      354,
+      412,
+      413,
+      545,
+      833,
+      954,
+      967,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "Ssp5230I",
+    "sequence": "GACGTC",
+    "frequency": 1,
+    "locations": [
+      2617
+    ]
+  },
+  {
+    "name": "SspAI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "SspD5I",
+    "sequence": "GGTGA",
+    "frequency": 7,
+    "locations": [
+      12,
+      21,
+      2173,
+      2414,
+      1550,
+      1777,
+      2399
+    ]
+  },
+  {
+    "name": "SspDI",
+    "sequence": "GGCGCC",
+    "frequency": 1,
+    "locations": [
+      235
+    ]
+  },
+  {
+    "name": "SspI",
+    "sequence": "AATATT",
+    "frequency": 1,
+    "locations": [
+      2501
+    ]
+  },
+  {
+    "name": "Sst12I",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "SstI",
+    "sequence": "GAGCTC",
+    "frequency": 1,
+    "locations": [
+      402
+    ]
+  },
+  {
+    "name": "Sth117I",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "Sth132I",
+    "sequence": "CCCG",
+    "frequency": 24,
+    "locations": [
+      47,
+      97,
+      412,
+      598,
+      933,
+      1132,
+      1141,
+      1185,
+      1699,
+      2232,
+      2600,
+      83,
+      115,
+      125,
+      285,
+      414,
+      611,
+      656,
+      1040,
+      1478,
+      1723,
+      1882,
+      2245,
+      2306
+    ]
+  },
+  {
+    "name": "Sth134I",
+    "sequence": "CCGG",
+    "frequency": 13,
+    "locations": [
+      48,
+      82,
+      413,
+      524,
+      1013,
+      1160,
+      1186,
+      1376,
+      1780,
+      1814,
+      1881,
+      1991,
+      2233
+    ]
+  },
+  {
+    "name": "Sth368I",
+    "sequence": "GATC",
+    "frequency": 15,
+    "locations": [
+      277,
+      418,
+      1373,
+      1448,
+      1459,
+      1467,
+      1545,
+      1557,
+      1662,
+      2003,
+      2021,
+      2067,
+      2325,
+      2342,
+      2378
+    ]
+  },
+  {
+    "name": "SthI",
+    "sequence": "GGTACC",
+    "frequency": 1,
+    "locations": [
+      408
+    ]
+  },
+  {
+    "name": "StsI",
+    "sequence": "GGATG",
+    "frequency": 5,
+    "locations": [
+      77,
+      321,
+      1679,
+      1860,
+      2147
+    ]
+  },
+  {
+    "name": "StyD4I",
+    "sequence": "CCNGG",
+    "frequency": 12,
+    "locations": [
+      47,
+      82,
+      354,
+      412,
+      413,
+      545,
+      833,
+      954,
+      967,
+      1185,
+      1881,
+      2232
+    ]
+  },
+  {
+    "name": "SuaI",
+    "sequence": "GGCC",
+    "frequency": 11,
+    "locations": [
+      287,
+      389,
+      646,
+      820,
+      831,
+      849,
+      1283,
+      1741,
+      1821,
+      2088,
+      2675
+    ]
+  },
+  {
+    "name": "SurI",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "TaaI",
+    "sequence": "ACNGT",
+    "frequency": 8,
+    "locations": [
+      19,
+      54,
+      262,
+      768,
+      839,
+      1309,
+      1622,
+      2137
+    ]
+  },
+  {
+    "name": "TaiI",
+    "sequence": "ACGT",
+    "frequency": 5,
+    "locations": [
+      374,
+      1509,
+      1925,
+      2298,
+      2618
+    ]
+  },
+  {
+    "name": "Taq52I",
+    "sequence": "GCWGC",
+    "frequency": 12,
+    "locations": [
+      41,
+      254,
+      327,
+      630,
+      711,
+      729,
+      1148,
+      1213,
+      1216,
+      1422,
+      1750,
+      2116
+    ]
+  },
+  {
+    "name": "TaqI",
+    "sequence": "TCGA",
+    "frequency": 4,
+    "locations": [
+      400,
+      430,
+      906,
+      2350
+    ]
+  },
+  {
+    "name": "TaqXI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "TasI",
+    "sequence": "AATT",
+    "frequency": 7,
+    "locations": [
+      397,
+      487,
+      504,
+      579,
+      1567,
+      1873,
+      2128
+    ]
+  },
+  {
+    "name": "TatI",
+    "sequence": "WGTACW",
+    "frequency": 2,
+    "locations": [
+      167,
+      2177
+    ]
+  },
+  {
+    "name": "TauI",
+    "sequence": "GCSGC",
+    "frequency": 7,
+    "locations": [
+      150,
+      732,
+      850,
+      1005,
+      2089,
+      2211,
+      2440
+    ]
+  },
+  {
+    "name": "TfiI",
+    "sequence": "GAWTC",
+    "frequency": 2,
+    "locations": [
+      641,
+      781
+    ]
+  },
+  {
+    "name": "ThaI",
+    "sequence": "CGCG",
+    "frequency": 10,
+    "locations": [
+      2,
+      4,
+      107,
+      652,
+      654,
+      852,
+      1433,
+      1763,
+      2256,
+      2588
+    ]
+  },
+  {
+    "name": "Tru1I",
+    "sequence": "TTAA",
+    "frequency": 13,
+    "locations": [
+      142,
+      339,
+      577,
+      636,
+      1512,
+      1564,
+      1569,
+      1583,
+      1636,
+      1871,
+      1910,
+      2275,
+      2647
+    ]
+  },
+  {
+    "name": "Tru201I",
+    "sequence": "RGATCY",
+    "frequency": 7,
+    "locations": [
+      417,
+      1447,
+      1458,
+      1544,
+      1556,
+      2324,
+      2341
+    ]
+  },
+  {
+    "name": "Tru9I",
+    "sequence": "TTAA",
+    "frequency": 13,
+    "locations": [
+      142,
+      339,
+      577,
+      636,
+      1512,
+      1564,
+      1569,
+      1583,
+      1636,
+      1871,
+      1910,
+      2275,
+      2647
+    ]
+  },
+  {
+    "name": "TscAI",
+    "sequence": "NNCASTGNN",
+    "frequency": 10,
+    "locations": [
+      390,
+      591,
+      700,
+      1206,
+      1219,
+      1490,
+      1639,
+      1744,
+      2091,
+      2118
+    ]
+  },
+  {
+    "name": "TscI",
+    "sequence": "ACGT",
+    "frequency": 5,
+    "locations": [
+      374,
+      1509,
+      1925,
+      2298,
+      2618
+    ]
+  },
+  {
+    "name": "TseI",
+    "sequence": "GCWGC",
+    "frequency": 12,
+    "locations": [
+      41,
+      254,
+      327,
+      630,
+      711,
+      729,
+      1148,
+      1213,
+      1216,
+      1422,
+      1750,
+      2116
+    ]
+  },
+  {
+    "name": "Tsp1I",
+    "sequence": "ACTGG",
+    "frequency": 11,
+    "locations": [
+      1209,
+      1222,
+      2170,
+      365,
+      391,
+      606,
+      1339,
+      1745,
+      1863,
+      1906,
+      2345
+    ]
+  },
+  {
+    "name": "Tsp32I",
+    "sequence": "TCGA",
+    "frequency": 4,
+    "locations": [
+      400,
+      430,
+      906,
+      2350
+    ]
+  },
+  {
+    "name": "Tsp32II",
+    "sequence": "TCGA",
+    "frequency": 4,
+    "locations": [
+      400,
+      430,
+      906,
+      2350
+    ]
+  },
+  {
+    "name": "Tsp45I",
+    "sequence": "GTSAC",
+    "frequency": 4,
+    "locations": [
+      57,
+      368,
+      1956,
+      2167
+    ]
+  },
+  {
+    "name": "Tsp49I",
+    "sequence": "ACGT",
+    "frequency": 5,
+    "locations": [
+      374,
+      1509,
+      1925,
+      2298,
+      2618
+    ]
+  },
+  {
+    "name": "Tsp4CI",
+    "sequence": "ACNGT",
+    "frequency": 8,
+    "locations": [
+      19,
+      54,
+      262,
+      768,
+      839,
+      1309,
+      1622,
+      2137
+    ]
+  },
+  {
+    "name": "Tsp509I",
+    "sequence": "AATT",
+    "frequency": 7,
+    "locations": [
+      397,
+      487,
+      504,
+      579,
+      1567,
+      1873,
+      2128
+    ]
+  },
+  {
+    "name": "Tsp8EI",
+    "sequence": "GCCNNNNNGGC",
+    "frequency": 2,
+    "locations": [
+      245,
+      1813
+    ]
+  },
+  {
+    "name": "TspDTI",
+    "sequence": "ATGAA",
+    "frequency": 4,
+    "locations": [
+      639,
+      1575,
+      1677,
+      1980
+    ]
+  },
+  {
+    "name": "TspEI",
+    "sequence": "AATT",
+    "frequency": 7,
+    "locations": [
+      397,
+      487,
+      504,
+      579,
+      1567,
+      1873,
+      2128
+    ]
+  },
+  {
+    "name": "TspGWI",
+    "sequence": "ACGGA",
+    "frequency": 2,
+    "locations": [
+      2466,
+      2149
+    ]
+  },
+  {
+    "name": "TspMI",
+    "sequence": "CCCGGG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "TspRI",
+    "sequence": "CASTGNN",
+    "frequency": 20,
+    "locations": [
+      392,
+      593,
+      702,
+      1208,
+      1221,
+      1492,
+      1641,
+      1746,
+      2093,
+      2120,
+      390,
+      591,
+      700,
+      1206,
+      1219,
+      1490,
+      1639,
+      1744,
+      2091,
+      2118
+    ]
+  },
+  {
+    "name": "Tth111II",
+    "sequence": "CAARCA",
+    "frequency": 3,
+    "locations": [
+      1380,
+      1419,
+      1413
+    ]
+  },
+  {
+    "name": "TthHB8I",
+    "sequence": "TCGA",
+    "frequency": 4,
+    "locations": [
+      400,
+      430,
+      906,
+      2350
+    ]
+  },
+  {
+    "name": "Uba153AI",
+    "sequence": "CAGCTG",
+    "frequency": 2,
+    "locations": [
+      306,
+      628
+    ]
+  },
+  {
+    "name": "Uba4009I",
+    "sequence": "GGATCC",
+    "frequency": 1,
+    "locations": [
+      417
+    ]
+  },
+  {
+    "name": "UbaM39I",
+    "sequence": "CAGCTG",
+    "frequency": 2,
+    "locations": [
+      306,
+      628
+    ]
+  },
+  {
+    "name": "UnbI",
+    "sequence": "GGNCC",
+    "frequency": 6,
+    "locations": [
+      286,
+      1741,
+      1820,
+      1837,
+      2059,
+      2675
+    ]
+  },
+  {
+    "name": "UthSI",
+    "sequence": "CCCGGG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "Uur960I",
+    "sequence": "GCNGC",
+    "frequency": 19,
+    "locations": [
+      41,
+      150,
+      254,
+      327,
+      630,
+      711,
+      729,
+      732,
+      850,
+      1005,
+      1148,
+      1213,
+      1216,
+      1422,
+      1750,
+      2089,
+      2116,
+      2211,
+      2440
+    ]
+  },
+  {
+    "name": "VneI",
+    "sequence": "GTGCAC",
+    "frequency": 3,
+    "locations": [
+      177,
+      1120,
+      2366
+    ]
+  },
+  {
+    "name": "VpaK11AI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "VpaK11BI",
+    "sequence": "GGWCC",
+    "frequency": 2,
+    "locations": [
+      1837,
+      2059
+    ]
+  },
+  {
+    "name": "VpaK32I",
+    "sequence": "GCTCTTC",
+    "frequency": 1,
+    "locations": [
+      683
+    ]
+  },
+  {
+    "name": "VspI",
+    "sequence": "ATTAAT",
+    "frequency": 3,
+    "locations": [
+      576,
+      635,
+      1870
+    ]
+  },
+  {
+    "name": "XapI",
+    "sequence": "RAATTY",
+    "frequency": 1,
+    "locations": [
+      396
+    ]
+  },
+  {
+    "name": "XbaI",
+    "sequence": "TCTAGA",
+    "frequency": 1,
+    "locations": [
+      423
+    ]
+  },
+  {
+    "name": "XceI",
+    "sequence": "RCATGY",
+    "frequency": 3,
+    "locations": [
+      37,
+      441,
+      806
+    ]
+  },
+  {
+    "name": "XciI",
+    "sequence": "GTCGAC",
+    "frequency": 1,
+    "locations": [
+      429
+    ]
+  },
+  {
+    "name": "XcyI",
+    "sequence": "CCCGGG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "XhoII",
+    "sequence": "RGATCY",
+    "frequency": 7,
+    "locations": [
+      417,
+      1447,
+      1458,
+      1544,
+      1556,
+      2324,
+      2341
+    ]
+  },
+  {
+    "name": "XmaCI",
+    "sequence": "CCCGGG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "XmaI",
+    "sequence": "CCCGGG",
+    "frequency": 1,
+    "locations": [
+      412
+    ]
+  },
+  {
+    "name": "XmiI",
+    "sequence": "GTMKAC",
+    "frequency": 1,
+    "locations": [
+      429
+    ]
+  },
+  {
+    "name": "XmnI",
+    "sequence": "GAANNNNTTC",
+    "frequency": 1,
+    "locations": [
+      2294
+    ]
+  },
+  {
+    "name": "XorII",
+    "sequence": "CGATCG",
+    "frequency": 2,
+    "locations": [
+      276,
+      2066
+    ]
+  },
+  {
+    "name": "XspI",
+    "sequence": "CTAG",
+    "frequency": 4,
+    "locations": [
+      424,
+      1301,
+      1554,
+      1889
+    ]
+  },
+  {
+    "name": "YenI",
+    "sequence": "CTGCAG",
+    "frequency": 1,
+    "locations": [
+      435
+    ]
+  },
+  {
+    "name": "ZanI",
+    "sequence": "CCWGG",
+    "frequency": 5,
+    "locations": [
+      354,
+      545,
+      833,
+      954,
+      967
+    ]
+  },
+  {
+    "name": "ZraI",
+    "sequence": "GACGTC",
+    "frequency": 1,
+    "locations": [
+      2617
+    ]
+  },
+  {
+    "name": "ZrmI",
+    "sequence": "AGTACT",
+    "frequency": 1,
+    "locations": [
+      2177
+    ]
+  }
+]

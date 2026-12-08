@@ -1,0 +1,6241 @@
+{
+  "enzymes": {
+    "AanI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TTATAA",
+      "size": 6
+    },
+    "AarI": {
+      "fst3": 8,
+      "fst5": 11,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACCTGC",
+      "size": 7
+    },
+    "AasI": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACNNNNNNGTC",
+      "size": 12
+    },
+    "AatII": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACGTC",
+      "size": 6
+    },
+    "AbaSI": {
+      "fst3": 9,
+      "fst5": 12,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "C",
+      "size": 1
+    },
+    "AbsI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTCGAGG",
+      "size": 8
+    },
+    "Acc16I": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TGCGCA",
+      "size": 6
+    },
+    "Acc36I": {
+      "fst3": 8,
+      "fst5": 10,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACCTGC",
+      "size": 6
+    },
+    "Acc65I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGTACC",
+      "size": 6
+    },
+    "AccB1I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGYRCC",
+      "size": 6
+    },
+    "AccB7I": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCANNNNNTGG",
+      "size": 11
+    },
+    "AccBSI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": false,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCGCTC",
+      "size": 6
+    },
+    "AccI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTMKAC",
+      "size": 6
+    },
+    "AccII": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGCG",
+      "size": 4
+    },
+    "AccIII": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCCGGA",
+      "size": 6
+    },
+    "AciI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": false,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCGC",
+      "size": 4
+    },
+    "AclI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "AACGTT",
+      "size": 6
+    },
+    "AclWI": {
+      "fst3": 5,
+      "fst5": 9,
+      "is_palindromic": false,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGATC",
+      "size": 5
+    },
+    "AcoI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "YGGCCR",
+      "size": 6
+    },
+    "AcsI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "RAATTY",
+      "size": 6
+    },
+    "AcuI": {
+      "fst3": 14,
+      "fst5": 22,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTGAAG",
+      "size": 6
+    },
+    "AcvI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACGTG",
+      "size": 6
+    },
+    "AcyI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GRCGYC",
+      "size": 6
+    },
+    "AdeI": {
+      "fst3": -6,
+      "fst5": 6,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACNNNGTG",
+      "size": 9
+    },
+    "AfaI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTAC",
+      "size": 4
+    },
+    "AfeI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "AGCGCT",
+      "size": 6
+    },
+    "AfiI": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCNNNNNNNGG",
+      "size": 11
+    },
+    "AflII": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTTAAG",
+      "size": 6
+    },
+    "AflIII": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACRYGT",
+      "size": 6
+    },
+    "AgeI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACCGGT",
+      "size": 6
+    },
+    "AgsI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "TTSAA",
+      "size": 5
+    },
+    "AhdI": {
+      "fst3": -6,
+      "fst5": 6,
+      "is_palindromic": true,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACNNNNNGTC",
+      "size": 11
+    },
+    "AhlI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACTAGT",
+      "size": 6
+    },
+    "AjiI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": false,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACGTC",
+      "size": 6
+    },
+    "AjnI": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCWGG",
+      "size": 5
+    },
+    "AjuI": {
+      "fst3": -26,
+      "fst5": -7,
+      "is_palindromic": false,
+      "ovhg": 5,
+      "scd3": 6,
+      "scd5": 25,
+      "site": "GAANNNNNNNTTGG",
+      "size": 14
+    },
+    "AleI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACNNNNGTG",
+      "size": 10
+    },
+    "AloI": {
+      "fst3": -25,
+      "fst5": -7,
+      "is_palindromic": false,
+      "ovhg": 5,
+      "scd3": 7,
+      "scd5": 25,
+      "site": "GAACNNNNNNTCC",
+      "size": 13
+    },
+    "AluBI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "AGCT",
+      "size": 4
+    },
+    "AluI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "AGCT",
+      "size": 4
+    },
+    "Alw21I": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GWGCWC",
+      "size": 6
+    },
+    "Alw26I": {
+      "fst3": 5,
+      "fst5": 6,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTCTC",
+      "size": 5
+    },
+    "Alw44I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTGCAC",
+      "size": 6
+    },
+    "AlwI": {
+      "fst3": 5,
+      "fst5": 9,
+      "is_palindromic": false,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGATC",
+      "size": 5
+    },
+    "AlwNI": {
+      "fst3": -6,
+      "fst5": 6,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CAGNNNCTG",
+      "size": 9
+    },
+    "Ama87I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CYCGRG",
+      "size": 6
+    },
+    "Aor13HI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCCGGA",
+      "size": 6
+    },
+    "Aor51HI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "AGCGCT",
+      "size": 6
+    },
+    "AoxI": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCC",
+      "size": 4
+    },
+    "ApaI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGGCCC",
+      "size": 6
+    },
+    "ApaLI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTGCAC",
+      "size": 6
+    },
+    "ApeKI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCWGC",
+      "size": 5
+    },
+    "ApoI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "RAATTY",
+      "size": 6
+    },
+    "ArsI": {
+      "fst3": -26,
+      "fst5": -8,
+      "is_palindromic": false,
+      "ovhg": 5,
+      "scd3": 6,
+      "scd5": 24,
+      "site": "GACNNNNNNTTYG",
+      "size": 13
+    },
+    "AscI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCGCGCC",
+      "size": 8
+    },
+    "AseI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ATTAAT",
+      "size": 6
+    },
+    "AsiGI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACCGGT",
+      "size": 6
+    },
+    "AsiSI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGATCGC",
+      "size": 8
+    },
+    "Asp700I": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAANNNNTTC",
+      "size": 10
+    },
+    "Asp718I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGTACC",
+      "size": 6
+    },
+    "AspA2I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTAGG",
+      "size": 6
+    },
+    "AspLEI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGC",
+      "size": 4
+    },
+    "AspS9I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGNCC",
+      "size": 5
+    },
+    "AsuC2I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCSGG",
+      "size": 5
+    },
+    "AsuHPI": {
+      "fst3": 7,
+      "fst5": 13,
+      "is_palindromic": false,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGTGA",
+      "size": 5
+    },
+    "AsuII": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "TTCGAA",
+      "size": 6
+    },
+    "AsuNHI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCTAGC",
+      "size": 6
+    },
+    "AvaI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CYCGRG",
+      "size": 6
+    },
+    "AvaII": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGWCC",
+      "size": 5
+    },
+    "AvrII": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTAGG",
+      "size": 6
+    },
+    "AxyI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTNAGG",
+      "size": 7
+    },
+    "BaeGI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GKGCMC",
+      "size": 6
+    },
+    "BaeI": {
+      "fst3": -26,
+      "fst5": -10,
+      "is_palindromic": false,
+      "ovhg": 5,
+      "scd3": 7,
+      "scd5": 23,
+      "site": "ACNNNNGTAYC",
+      "size": 11
+    },
+    "BalI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TGGCCA",
+      "size": 6
+    },
+    "BamHI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGATCC",
+      "size": 6
+    },
+    "BanI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGYRCC",
+      "size": 6
+    },
+    "BanII": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GRGCYC",
+      "size": 6
+    },
+    "BarI": {
+      "fst3": -25,
+      "fst5": -7,
+      "is_palindromic": false,
+      "ovhg": 5,
+      "scd3": 7,
+      "scd5": 25,
+      "site": "GAAGNNNNNNTAC",
+      "size": 13
+    },
+    "BauI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACGAG",
+      "size": 6
+    },
+    "BbrPI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACGTG",
+      "size": 6
+    },
+    "BbsI": {
+      "fst3": 6,
+      "fst5": 8,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAAGAC",
+      "size": 6
+    },
+    "Bbv12I": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GWGCWC",
+      "size": 6
+    },
+    "BbvCI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": false,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTCAGC",
+      "size": 7
+    },
+    "BbvI": {
+      "fst3": 12,
+      "fst5": 13,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCAGC",
+      "size": 5
+    },
+    "BccI": {
+      "fst3": 5,
+      "fst5": 9,
+      "is_palindromic": false,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCATC",
+      "size": 5
+    },
+    "BceAI": {
+      "fst3": 14,
+      "fst5": 17,
+      "is_palindromic": false,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACGGC",
+      "size": 5
+    },
+    "BcgI": {
+      "fst3": -24,
+      "fst5": -10,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": 10,
+      "scd5": 24,
+      "site": "CGANNNNNNTGC",
+      "size": 12
+    },
+    "BciT130I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCWGG",
+      "size": 5
+    },
+    "BciVI": {
+      "fst3": 5,
+      "fst5": 12,
+      "is_palindromic": false,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTATCC",
+      "size": 6
+    },
+    "BclI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "TGATCA",
+      "size": 6
+    },
+    "BcnI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCSGG",
+      "size": 5
+    },
+    "BcoDI": {
+      "fst3": 5,
+      "fst5": 6,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTCTC",
+      "size": 5
+    },
+    "BcuI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACTAGT",
+      "size": 6
+    },
+    "BfaI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTAG",
+      "size": 4
+    },
+    "BfmI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTRYAG",
+      "size": 6
+    },
+    "BfoI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "RGCGCY",
+      "size": 6
+    },
+    "BfrI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTTAAG",
+      "size": 6
+    },
+    "BfuAI": {
+      "fst3": 8,
+      "fst5": 10,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACCTGC",
+      "size": 6
+    },
+    "BfuI": {
+      "fst3": 5,
+      "fst5": 12,
+      "is_palindromic": false,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTATCC",
+      "size": 6
+    },
+    "BglI": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCCNNNNNGGC",
+      "size": 11
+    },
+    "BglII": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "AGATCT",
+      "size": 6
+    },
+    "BisI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCNGC",
+      "size": 5
+    },
+    "BlnI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTAGG",
+      "size": 6
+    },
+    "BlpI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCTNAGC",
+      "size": 7
+    },
+    "BlsI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCNGC",
+      "size": 5
+    },
+    "BmcAI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "AGTACT",
+      "size": 6
+    },
+    "Bme1390I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCNGG",
+      "size": 5
+    },
+    "Bme18I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGWCC",
+      "size": 5
+    },
+    "BmeRI": {
+      "fst3": -6,
+      "fst5": 6,
+      "is_palindromic": true,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACNNNNNGTC",
+      "size": 11
+    },
+    "BmeT110I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CYCGRG",
+      "size": 6
+    },
+    "BmgBI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": false,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACGTC",
+      "size": 6
+    },
+    "BmgT120I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGNCC",
+      "size": 5
+    },
+    "BmiI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGNNCC",
+      "size": 6
+    },
+    "BmrFI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCNGG",
+      "size": 5
+    },
+    "BmrI": {
+      "fst3": 4,
+      "fst5": 11,
+      "is_palindromic": false,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACTGGG",
+      "size": 6
+    },
+    "BmsI": {
+      "fst3": 9,
+      "fst5": 10,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCATC",
+      "size": 5
+    },
+    "BmtI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCTAGC",
+      "size": 6
+    },
+    "BmuI": {
+      "fst3": 4,
+      "fst5": 11,
+      "is_palindromic": false,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACTGGG",
+      "size": 6
+    },
+    "BoxI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACNNNNGTC",
+      "size": 10
+    },
+    "BpiI": {
+      "fst3": 6,
+      "fst5": 8,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAAGAC",
+      "size": 6
+    },
+    "BplI": {
+      "fst3": -24,
+      "fst5": -8,
+      "is_palindromic": true,
+      "ovhg": 5,
+      "scd3": 8,
+      "scd5": 24,
+      "site": "GAGNNNNNCTC",
+      "size": 11
+    },
+    "BpmI": {
+      "fst3": 14,
+      "fst5": 22,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTGGAG",
+      "size": 6
+    },
+    "Bpu10I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": false,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTNAGC",
+      "size": 7
+    },
+    "Bpu1102I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCTNAGC",
+      "size": 7
+    },
+    "Bpu14I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "TTCGAA",
+      "size": 6
+    },
+    "BpuEI": {
+      "fst3": 14,
+      "fst5": 22,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTTGAG",
+      "size": 6
+    },
+    "BpuMI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCSGG",
+      "size": 5
+    },
+    "Bsa29I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ATCGAT",
+      "size": 6
+    },
+    "BsaAI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "YACGTR",
+      "size": 6
+    },
+    "BsaBI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GATNNNNATC",
+      "size": 10
+    },
+    "BsaHI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GRCGYC",
+      "size": 6
+    },
+    "BsaI": {
+      "fst3": 5,
+      "fst5": 7,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGTCTC",
+      "size": 6
+    },
+    "BsaJI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCNNGG",
+      "size": 6
+    },
+    "BsaWI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "WCCGGW",
+      "size": 6
+    },
+    "BsaXI": {
+      "fst3": -23,
+      "fst5": -9,
+      "is_palindromic": false,
+      "ovhg": 3,
+      "scd3": 7,
+      "scd5": 21,
+      "site": "ACNNNNNCTCC",
+      "size": 11
+    },
+    "Bsc4I": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCNNNNNNNGG",
+      "size": 11
+    },
+    "Bse118I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "RCCGGY",
+      "size": 6
+    },
+    "Bse1I": {
+      "fst3": -1,
+      "fst5": 6,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACTGG",
+      "size": 5
+    },
+    "Bse21I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTNAGG",
+      "size": 7
+    },
+    "Bse3DI": {
+      "fst3": 0,
+      "fst5": 8,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCAATG",
+      "size": 6
+    },
+    "Bse8I": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GATNNNNATC",
+      "size": 10
+    },
+    "BseAI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCCGGA",
+      "size": 6
+    },
+    "BseBI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCWGG",
+      "size": 5
+    },
+    "BseCI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ATCGAT",
+      "size": 6
+    },
+    "BseDI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCNNGG",
+      "size": 6
+    },
+    "BseGI": {
+      "fst3": 0,
+      "fst5": 7,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGATG",
+      "size": 5
+    },
+    "BseJI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GATNNNNATC",
+      "size": 10
+    },
+    "BseLI": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCNNNNNNNGG",
+      "size": 11
+    },
+    "BseMI": {
+      "fst3": 0,
+      "fst5": 8,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCAATG",
+      "size": 6
+    },
+    "BseMII": {
+      "fst3": 8,
+      "fst5": 15,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTCAG",
+      "size": 5
+    },
+    "BseNI": {
+      "fst3": -1,
+      "fst5": 6,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACTGG",
+      "size": 5
+    },
+    "BsePI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGCGC",
+      "size": 6
+    },
+    "BseRI": {
+      "fst3": 8,
+      "fst5": 16,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAGGAG",
+      "size": 6
+    },
+    "BseSI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GKGCMC",
+      "size": 6
+    },
+    "BseX3I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGGCCG",
+      "size": 6
+    },
+    "BseXI": {
+      "fst3": 12,
+      "fst5": 13,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCAGC",
+      "size": 5
+    },
+    "BseYI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCCAGC",
+      "size": 6
+    },
+    "BsgI": {
+      "fst3": 14,
+      "fst5": 22,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTGCAG",
+      "size": 6
+    },
+    "Bsh1236I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGCG",
+      "size": 4
+    },
+    "Bsh1285I": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGRYCG",
+      "size": 6
+    },
+    "BshFI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCC",
+      "size": 4
+    },
+    "BshNI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGYRCC",
+      "size": 6
+    },
+    "BshTI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACCGGT",
+      "size": 6
+    },
+    "BshVI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ATCGAT",
+      "size": 6
+    },
+    "BsiEI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGRYCG",
+      "size": 6
+    },
+    "BsiHKAI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GWGCWC",
+      "size": 6
+    },
+    "BsiHKCI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CYCGRG",
+      "size": 6
+    },
+    "BsiSI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCGG",
+      "size": 4
+    },
+    "BsiWI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGTACG",
+      "size": 6
+    },
+    "BslFI": {
+      "fst3": 14,
+      "fst5": 15,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGGAC",
+      "size": 5
+    },
+    "BslI": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCNNNNNNNGG",
+      "size": 11
+    },
+    "BsmAI": {
+      "fst3": 5,
+      "fst5": 6,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTCTC",
+      "size": 5
+    },
+    "BsmBI": {
+      "fst3": 5,
+      "fst5": 7,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGTCTC",
+      "size": 6
+    },
+    "BsmFI": {
+      "fst3": 14,
+      "fst5": 15,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGGAC",
+      "size": 5
+    },
+    "BsmI": {
+      "fst3": -1,
+      "fst5": 7,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAATGC",
+      "size": 6
+    },
+    "BsnI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCC",
+      "size": 4
+    },
+    "Bso31I": {
+      "fst3": 5,
+      "fst5": 7,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGTCTC",
+      "size": 6
+    },
+    "BsoBI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CYCGRG",
+      "size": 6
+    },
+    "Bsp119I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "TTCGAA",
+      "size": 6
+    },
+    "Bsp120I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGGCCC",
+      "size": 6
+    },
+    "Bsp1286I": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GDGCHC",
+      "size": 6
+    },
+    "Bsp13I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCCGGA",
+      "size": 6
+    },
+    "Bsp1407I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "TGTACA",
+      "size": 6
+    },
+    "Bsp143I": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GATC",
+      "size": 4
+    },
+    "Bsp1720I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCTNAGC",
+      "size": 7
+    },
+    "Bsp19I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCATGG",
+      "size": 6
+    },
+    "Bsp68I": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCGCGA",
+      "size": 6
+    },
+    "BspACI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": false,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCGC",
+      "size": 4
+    },
+    "BspANI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCC",
+      "size": 4
+    },
+    "BspCNI": {
+      "fst3": 7,
+      "fst5": 14,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTCAG",
+      "size": 5
+    },
+    "BspDI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ATCGAT",
+      "size": 6
+    },
+    "BspEI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCCGGA",
+      "size": 6
+    },
+    "BspFNI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGCG",
+      "size": 4
+    },
+    "BspHI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCATGA",
+      "size": 6
+    },
+    "BspLI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGNNCC",
+      "size": 6
+    },
+    "BspMAI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTGCAG",
+      "size": 6
+    },
+    "BspMI": {
+      "fst3": 8,
+      "fst5": 10,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACCTGC",
+      "size": 6
+    },
+    "BspOI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCTAGC",
+      "size": 6
+    },
+    "BspPI": {
+      "fst3": 5,
+      "fst5": 9,
+      "is_palindromic": false,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGATC",
+      "size": 5
+    },
+    "BspQI": {
+      "fst3": 4,
+      "fst5": 8,
+      "is_palindromic": false,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCTCTTC",
+      "size": 7
+    },
+    "BspT104I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "TTCGAA",
+      "size": 6
+    },
+    "BspT107I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGYRCC",
+      "size": 6
+    },
+    "BspTI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTTAAG",
+      "size": 6
+    },
+    "BspTNI": {
+      "fst3": 5,
+      "fst5": 7,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGTCTC",
+      "size": 6
+    },
+    "BsrBI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": false,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCGCTC",
+      "size": 6
+    },
+    "BsrDI": {
+      "fst3": 0,
+      "fst5": 8,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCAATG",
+      "size": 6
+    },
+    "BsrFI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "RCCGGY",
+      "size": 6
+    },
+    "BsrGI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "TGTACA",
+      "size": 6
+    },
+    "BsrI": {
+      "fst3": -1,
+      "fst5": 6,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACTGG",
+      "size": 5
+    },
+    "BssAI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "RCCGGY",
+      "size": 6
+    },
+    "BssECI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCNNGG",
+      "size": 6
+    },
+    "BssHII": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGCGC",
+      "size": 6
+    },
+    "BssMI": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GATC",
+      "size": 4
+    },
+    "BssNAI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTATAC",
+      "size": 6
+    },
+    "BssNI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GRCGYC",
+      "size": 6
+    },
+    "BssSI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACGAG",
+      "size": 6
+    },
+    "BssT1I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCWWGG",
+      "size": 6
+    },
+    "Bst1107I": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTATAC",
+      "size": 6
+    },
+    "Bst2BI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACGAG",
+      "size": 6
+    },
+    "Bst2UI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCWGG",
+      "size": 5
+    },
+    "Bst4CI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACNGT",
+      "size": 5
+    },
+    "Bst6I": {
+      "fst3": 4,
+      "fst5": 7,
+      "is_palindromic": false,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTCTTC",
+      "size": 6
+    },
+    "BstACI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GRCGYC",
+      "size": 6
+    },
+    "BstAFI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTTAAG",
+      "size": 6
+    },
+    "BstAPI": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCANNNNNTGC",
+      "size": 11
+    },
+    "BstAUI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "TGTACA",
+      "size": 6
+    },
+    "BstBAI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "YACGTR",
+      "size": 6
+    },
+    "BstBI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "TTCGAA",
+      "size": 6
+    },
+    "BstC8I": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCNNGC",
+      "size": 6
+    },
+    "BstDEI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTNAG",
+      "size": 5
+    },
+    "BstDSI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCRYGG",
+      "size": 6
+    },
+    "BstEII": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGTNACC",
+      "size": 7
+    },
+    "BstENI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTNNNNNAGG",
+      "size": 11
+    },
+    "BstF5I": {
+      "fst3": 0,
+      "fst5": 7,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGATG",
+      "size": 5
+    },
+    "BstFNI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGCG",
+      "size": 4
+    },
+    "BstH2I": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "RGCGCY",
+      "size": 6
+    },
+    "BstHHI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGC",
+      "size": 4
+    },
+    "BstKTI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GATC",
+      "size": 4
+    },
+    "BstMAI": {
+      "fst3": 5,
+      "fst5": 6,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTCTC",
+      "size": 5
+    },
+    "BstMBI": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GATC",
+      "size": 4
+    },
+    "BstMCI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGRYCG",
+      "size": 6
+    },
+    "BstMWI": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCNNNNNNNGC",
+      "size": 11
+    },
+    "BstNI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCWGG",
+      "size": 5
+    },
+    "BstNSI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "RCATGY",
+      "size": 6
+    },
+    "BstPAI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACNNNNGTC",
+      "size": 10
+    },
+    "BstPI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGTNACC",
+      "size": 7
+    },
+    "BstSCI": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCNGG",
+      "size": 5
+    },
+    "BstSFI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTRYAG",
+      "size": 6
+    },
+    "BstSLI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GKGCMC",
+      "size": 6
+    },
+    "BstSNI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TACGTA",
+      "size": 6
+    },
+    "BstUI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGCG",
+      "size": 4
+    },
+    "BstV1I": {
+      "fst3": 12,
+      "fst5": 13,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCAGC",
+      "size": 5
+    },
+    "BstV2I": {
+      "fst3": 6,
+      "fst5": 8,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAAGAC",
+      "size": 6
+    },
+    "BstX2I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "RGATCY",
+      "size": 6
+    },
+    "BstXI": {
+      "fst3": -8,
+      "fst5": 8,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCANNNNNNTGG",
+      "size": 12
+    },
+    "BstYI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "RGATCY",
+      "size": 6
+    },
+    "BstZ17I": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTATAC",
+      "size": 6
+    },
+    "BstZI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGGCCG",
+      "size": 6
+    },
+    "Bsu15I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ATCGAT",
+      "size": 6
+    },
+    "Bsu36I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTNAGG",
+      "size": 7
+    },
+    "BsuI": {
+      "fst3": 5,
+      "fst5": 12,
+      "is_palindromic": false,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTATCC",
+      "size": 6
+    },
+    "BsuRI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCC",
+      "size": 4
+    },
+    "BsuTUI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ATCGAT",
+      "size": 6
+    },
+    "BtgI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCRYGG",
+      "size": 6
+    },
+    "BtgZI": {
+      "fst3": 14,
+      "fst5": 16,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGATG",
+      "size": 6
+    },
+    "BtrI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": false,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACGTC",
+      "size": 6
+    },
+    "BtsCI": {
+      "fst3": 0,
+      "fst5": 7,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGATG",
+      "size": 5
+    },
+    "BtsI": {
+      "fst3": 0,
+      "fst5": 8,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCAGTG",
+      "size": 6
+    },
+    "BtsIMutI": {
+      "fst3": 0,
+      "fst5": 7,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CAGTG",
+      "size": 5
+    },
+    "BtuMI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCGCGA",
+      "size": 6
+    },
+    "BveI": {
+      "fst3": 8,
+      "fst5": 10,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACCTGC",
+      "size": 6
+    },
+    "Cac8I": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCNNGC",
+      "size": 6
+    },
+    "CaiI": {
+      "fst3": -6,
+      "fst5": 6,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CAGNNNCTG",
+      "size": 9
+    },
+    "CciI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCATGA",
+      "size": 6
+    },
+    "CciNI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGGCCGC",
+      "size": 8
+    },
+    "CfoI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGC",
+      "size": 4
+    },
+    "Cfr10I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "RCCGGY",
+      "size": 6
+    },
+    "Cfr13I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGNCC",
+      "size": 5
+    },
+    "Cfr42I": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCGCGG",
+      "size": 6
+    },
+    "Cfr9I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCCGGG",
+      "size": 6
+    },
+    "ClaI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ATCGAT",
+      "size": 6
+    },
+    "CpoI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGGWCCG",
+      "size": 7
+    },
+    "CseI": {
+      "fst3": 10,
+      "fst5": 10,
+      "is_palindromic": false,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACGC",
+      "size": 5
+    },
+    "CsiI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACCWGGT",
+      "size": 7
+    },
+    "Csp6I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTAC",
+      "size": 4
+    },
+    "CspAI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACCGGT",
+      "size": 6
+    },
+    "CspCI": {
+      "fst3": -25,
+      "fst5": -11,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": 10,
+      "scd5": 24,
+      "site": "CAANNNNNGTGG",
+      "size": 12
+    },
+    "CspI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGGWCCG",
+      "size": 7
+    },
+    "CviAII": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CATG",
+      "size": 4
+    },
+    "CviJI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "RGCY",
+      "size": 4
+    },
+    "CviKI_1": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "RGCY",
+      "size": 4
+    },
+    "CviQI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTAC",
+      "size": 4
+    },
+    "DdeI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTNAG",
+      "size": 5
+    },
+    "DinI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCGCC",
+      "size": 6
+    },
+    "DpnI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GATC",
+      "size": 4
+    },
+    "DpnII": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GATC",
+      "size": 4
+    },
+    "DraI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TTTAAA",
+      "size": 6
+    },
+    "DraIII": {
+      "fst3": -6,
+      "fst5": 6,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACNNNGTG",
+      "size": 9
+    },
+    "DrdI": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACNNNNNNGTC",
+      "size": 12
+    },
+    "DriI": {
+      "fst3": -6,
+      "fst5": 6,
+      "is_palindromic": true,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACNNNNNGTC",
+      "size": 11
+    },
+    "DseDI": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACNNNNNNGTC",
+      "size": 12
+    },
+    "EaeI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "YGGCCR",
+      "size": 6
+    },
+    "EagI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGGCCG",
+      "size": 6
+    },
+    "Eam1104I": {
+      "fst3": 4,
+      "fst5": 7,
+      "is_palindromic": false,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTCTTC",
+      "size": 6
+    },
+    "Eam1105I": {
+      "fst3": -6,
+      "fst5": 6,
+      "is_palindromic": true,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACNNNNNGTC",
+      "size": 11
+    },
+    "EarI": {
+      "fst3": 4,
+      "fst5": 7,
+      "is_palindromic": false,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTCTTC",
+      "size": 6
+    },
+    "EciI": {
+      "fst3": 9,
+      "fst5": 17,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCGGA",
+      "size": 6
+    },
+    "Ecl136II": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAGCTC",
+      "size": 6
+    },
+    "EclXI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGGCCG",
+      "size": 6
+    },
+    "Eco105I": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TACGTA",
+      "size": 6
+    },
+    "Eco130I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCWWGG",
+      "size": 6
+    },
+    "Eco147I": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "AGGCCT",
+      "size": 6
+    },
+    "Eco24I": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GRGCYC",
+      "size": 6
+    },
+    "Eco31I": {
+      "fst3": 5,
+      "fst5": 7,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGTCTC",
+      "size": 6
+    },
+    "Eco32I": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GATATC",
+      "size": 6
+    },
+    "Eco47I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGWCC",
+      "size": 5
+    },
+    "Eco47III": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "AGCGCT",
+      "size": 6
+    },
+    "Eco52I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGGCCG",
+      "size": 6
+    },
+    "Eco53kI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAGCTC",
+      "size": 6
+    },
+    "Eco57I": {
+      "fst3": 14,
+      "fst5": 22,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTGAAG",
+      "size": 6
+    },
+    "Eco72I": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACGTG",
+      "size": 6
+    },
+    "Eco81I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTNAGG",
+      "size": 7
+    },
+    "Eco88I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CYCGRG",
+      "size": 6
+    },
+    "Eco91I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGTNACC",
+      "size": 7
+    },
+    "EcoICRI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAGCTC",
+      "size": 6
+    },
+    "EcoNI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTNNNNNAGG",
+      "size": 11
+    },
+    "EcoO109I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "RGGNCCY",
+      "size": 7
+    },
+    "EcoO65I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGTNACC",
+      "size": 7
+    },
+    "EcoRI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAATTC",
+      "size": 6
+    },
+    "EcoRII": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCWGG",
+      "size": 5
+    },
+    "EcoRV": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GATATC",
+      "size": 6
+    },
+    "EcoT14I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCWWGG",
+      "size": 6
+    },
+    "EcoT22I": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ATGCAT",
+      "size": 6
+    },
+    "EcoT38I": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GRGCYC",
+      "size": 6
+    },
+    "EgeI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCGCC",
+      "size": 6
+    },
+    "EheI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCGCC",
+      "size": 6
+    },
+    "ErhI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCWWGG",
+      "size": 6
+    },
+    "Esp3I": {
+      "fst3": 5,
+      "fst5": 7,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGTCTC",
+      "size": 6
+    },
+    "FaeI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CATG",
+      "size": 4
+    },
+    "FaiI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "YATR",
+      "size": 4
+    },
+    "FalI": {
+      "fst3": -24,
+      "fst5": -8,
+      "is_palindromic": true,
+      "ovhg": 5,
+      "scd3": 8,
+      "scd5": 24,
+      "site": "AAGNNNNNCTT",
+      "size": 11
+    },
+    "FaqI": {
+      "fst3": 14,
+      "fst5": 15,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGGAC",
+      "size": 5
+    },
+    "FatI": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CATG",
+      "size": 4
+    },
+    "FauI": {
+      "fst3": 6,
+      "fst5": 9,
+      "is_palindromic": false,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCCGC",
+      "size": 5
+    },
+    "FauNDI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CATATG",
+      "size": 6
+    },
+    "FbaI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "TGATCA",
+      "size": 6
+    },
+    "FblI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTMKAC",
+      "size": 6
+    },
+    "Fnu4HI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCNGC",
+      "size": 5
+    },
+    "FokI": {
+      "fst3": 13,
+      "fst5": 14,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGATG",
+      "size": 5
+    },
+    "FriOI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GRGCYC",
+      "size": 6
+    },
+    "FseI": {
+      "fst3": -6,
+      "fst5": 6,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCCGGCC",
+      "size": 8
+    },
+    "Fsp4HI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCNGC",
+      "size": 5
+    },
+    "FspAI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "RTGCGCAY",
+      "size": 8
+    },
+    "FspBI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTAG",
+      "size": 4
+    },
+    "FspEI": {
+      "fst3": 16,
+      "fst5": 14,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CC",
+      "size": 2
+    },
+    "FspI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TGCGCA",
+      "size": 6
+    },
+    "GlaI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGC",
+      "size": 4
+    },
+    "GluI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCNGC",
+      "size": 5
+    },
+    "GsaI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": false,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCCAGC",
+      "size": 6
+    },
+    "GsuI": {
+      "fst3": 14,
+      "fst5": 22,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTGGAG",
+      "size": 6
+    },
+    "HaeII": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "RGCGCY",
+      "size": 6
+    },
+    "HaeIII": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCC",
+      "size": 4
+    },
+    "HapII": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCGG",
+      "size": 4
+    },
+    "HgaI": {
+      "fst3": 10,
+      "fst5": 10,
+      "is_palindromic": false,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACGC",
+      "size": 5
+    },
+    "HhaI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGC",
+      "size": 4
+    },
+    "Hin1I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GRCGYC",
+      "size": 6
+    },
+    "Hin1II": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CATG",
+      "size": 4
+    },
+    "Hin6I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGC",
+      "size": 4
+    },
+    "HinP1I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGC",
+      "size": 4
+    },
+    "HincII": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTYRAC",
+      "size": 6
+    },
+    "HindII": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTYRAC",
+      "size": 6
+    },
+    "HindIII": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "AAGCTT",
+      "size": 6
+    },
+    "HinfI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GANTC",
+      "size": 5
+    },
+    "HpaI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTTAAC",
+      "size": 6
+    },
+    "HpaII": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCGG",
+      "size": 4
+    },
+    "HphI": {
+      "fst3": 7,
+      "fst5": 13,
+      "is_palindromic": false,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGTGA",
+      "size": 5
+    },
+    "Hpy166II": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTNNAC",
+      "size": 6
+    },
+    "Hpy188I": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCNGA",
+      "size": 5
+    },
+    "Hpy188III": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCNNGA",
+      "size": 6
+    },
+    "Hpy8I": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTNNAC",
+      "size": 6
+    },
+    "Hpy99I": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 5,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGWCG",
+      "size": 5
+    },
+    "HpyAV": {
+      "fst3": 5,
+      "fst5": 11,
+      "is_palindromic": false,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTTC",
+      "size": 5
+    },
+    "HpyCH4III": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACNGT",
+      "size": 5
+    },
+    "HpyCH4IV": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACGT",
+      "size": 4
+    },
+    "HpyCH4V": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TGCA",
+      "size": 4
+    },
+    "HpyF10VI": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCNNNNNNNGC",
+      "size": 11
+    },
+    "HpyF3I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTNAG",
+      "size": 5
+    },
+    "HpySE526I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACGT",
+      "size": 4
+    },
+    "Hsp92I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GRCGYC",
+      "size": 6
+    },
+    "Hsp92II": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CATG",
+      "size": 4
+    },
+    "HspAI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGC",
+      "size": 4
+    },
+    "KasI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCGCC",
+      "size": 6
+    },
+    "KflI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGGWCCC",
+      "size": 7
+    },
+    "Kpn2I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCCGGA",
+      "size": 6
+    },
+    "KpnI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGTACC",
+      "size": 6
+    },
+    "KroI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCCGGC",
+      "size": 6
+    },
+    "KroNI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCCGGC",
+      "size": 6
+    },
+    "Ksp22I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "TGATCA",
+      "size": 6
+    },
+    "KspAI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTTAAC",
+      "size": 6
+    },
+    "KspI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCGCGG",
+      "size": 6
+    },
+    "Kzo9I": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GATC",
+      "size": 4
+    },
+    "LguI": {
+      "fst3": 4,
+      "fst5": 8,
+      "is_palindromic": false,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCTCTTC",
+      "size": 7
+    },
+    "LmnI": {
+      "fst3": -1,
+      "fst5": 6,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCTCC",
+      "size": 5
+    },
+    "LpnPI": {
+      "fst3": 14,
+      "fst5": 14,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCDG",
+      "size": 4
+    },
+    "Lsp1109I": {
+      "fst3": 12,
+      "fst5": 13,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCAGC",
+      "size": 5
+    },
+    "LweI": {
+      "fst3": 9,
+      "fst5": 10,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCATC",
+      "size": 5
+    },
+    "MabI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACCWGGT",
+      "size": 7
+    },
+    "MaeI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTAG",
+      "size": 4
+    },
+    "MaeII": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACGT",
+      "size": 4
+    },
+    "MaeIII": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTNAC",
+      "size": 5
+    },
+    "MalI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GATC",
+      "size": 4
+    },
+    "MauBI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGCGCGCG",
+      "size": 8
+    },
+    "MbiI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": false,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCGCTC",
+      "size": 6
+    },
+    "MboI": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GATC",
+      "size": 4
+    },
+    "MboII": {
+      "fst3": 7,
+      "fst5": 13,
+      "is_palindromic": false,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAAGA",
+      "size": 5
+    },
+    "MfeI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CAATTG",
+      "size": 6
+    },
+    "MflI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "RGATCY",
+      "size": 6
+    },
+    "MhlI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GDGCHC",
+      "size": 6
+    },
+    "MlsI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TGGCCA",
+      "size": 6
+    },
+    "MluCI": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "AATT",
+      "size": 4
+    },
+    "MluI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACGCGT",
+      "size": 6
+    },
+    "MluNI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TGGCCA",
+      "size": 6
+    },
+    "Mly113I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCGCC",
+      "size": 6
+    },
+    "MlyI": {
+      "fst3": 5,
+      "fst5": 10,
+      "is_palindromic": false,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAGTC",
+      "size": 5
+    },
+    "MmeI": {
+      "fst3": 18,
+      "fst5": 26,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCCRAC",
+      "size": 6
+    },
+    "MnlI": {
+      "fst3": 6,
+      "fst5": 11,
+      "is_palindromic": false,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTC",
+      "size": 4
+    },
+    "Mox20I": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TGGCCA",
+      "size": 6
+    },
+    "Mph1103I": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ATGCAT",
+      "size": 6
+    },
+    "MreI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGCCGGCG",
+      "size": 8
+    },
+    "MroI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCCGGA",
+      "size": 6
+    },
+    "MroNI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCCGGC",
+      "size": 6
+    },
+    "MroXI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAANNNNTTC",
+      "size": 10
+    },
+    "MscI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TGGCCA",
+      "size": 6
+    },
+    "MseI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "TTAA",
+      "size": 4
+    },
+    "MslI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CAYNNNNRTG",
+      "size": 10
+    },
+    "Msp20I": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TGGCCA",
+      "size": 6
+    },
+    "MspA1I": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CMGCKG",
+      "size": 6
+    },
+    "MspCI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTTAAG",
+      "size": 6
+    },
+    "MspI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCGG",
+      "size": 4
+    },
+    "MspJI": {
+      "fst3": 13,
+      "fst5": 13,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CNNR",
+      "size": 4
+    },
+    "MspR9I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCNGG",
+      "size": 5
+    },
+    "MssI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTTTAAAC",
+      "size": 8
+    },
+    "MteI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGCNGCGC",
+      "size": 9
+    },
+    "MunI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CAATTG",
+      "size": 6
+    },
+    "Mva1269I": {
+      "fst3": -1,
+      "fst5": 7,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAATGC",
+      "size": 6
+    },
+    "MvaI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCWGG",
+      "size": 5
+    },
+    "MvnI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGCG",
+      "size": 4
+    },
+    "MwoI": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCNNNNNNNGC",
+      "size": 11
+    },
+    "NaeI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCCGGC",
+      "size": 6
+    },
+    "NarI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCGCC",
+      "size": 6
+    },
+    "NciI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCSGG",
+      "size": 5
+    },
+    "NcoI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCATGG",
+      "size": 6
+    },
+    "NdeI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CATATG",
+      "size": 6
+    },
+    "NdeII": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GATC",
+      "size": 4
+    },
+    "NgoMIV": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCCGGC",
+      "size": 6
+    },
+    "NheI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCTAGC",
+      "size": 6
+    },
+    "NlaIII": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CATG",
+      "size": 4
+    },
+    "NlaIV": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGNNCC",
+      "size": 6
+    },
+    "NmeAIII": {
+      "fst3": 19,
+      "fst5": 27,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCCGAG",
+      "size": 6
+    },
+    "NmuCI": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTSAC",
+      "size": 5
+    },
+    "NotI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGGCCGC",
+      "size": 8
+    },
+    "NruI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCGCGA",
+      "size": 6
+    },
+    "NsbI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TGCGCA",
+      "size": 6
+    },
+    "NsiI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ATGCAT",
+      "size": 6
+    },
+    "NspI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "RCATGY",
+      "size": 6
+    },
+    "NspV": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "TTCGAA",
+      "size": 6
+    },
+    "OliI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACNNNNGTG",
+      "size": 10
+    },
+    "PacI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "TTAATTAA",
+      "size": 8
+    },
+    "PaeI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCATGC",
+      "size": 6
+    },
+    "PaeR7I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTCGAG",
+      "size": 6
+    },
+    "PagI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCATGA",
+      "size": 6
+    },
+    "PalAI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCGCGCC",
+      "size": 8
+    },
+    "PaqCI": {
+      "fst3": 8,
+      "fst5": 11,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACCTGC",
+      "size": 7
+    },
+    "PasI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCCWGGG",
+      "size": 7
+    },
+    "PauI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGCGC",
+      "size": 6
+    },
+    "PceI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "AGGCCT",
+      "size": 6
+    },
+    "PciI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACATGT",
+      "size": 6
+    },
+    "PciSI": {
+      "fst3": 4,
+      "fst5": 8,
+      "is_palindromic": false,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCTCTTC",
+      "size": 7
+    },
+    "PcsI": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "WCGNNNNNNNCGW",
+      "size": 13
+    },
+    "PctI": {
+      "fst3": -1,
+      "fst5": 7,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAATGC",
+      "size": 6
+    },
+    "PdiI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCCGGC",
+      "size": 6
+    },
+    "PdmI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAANNNNTTC",
+      "size": 10
+    },
+    "PfeI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAWTC",
+      "size": 5
+    },
+    "Pfl23II": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGTACG",
+      "size": 6
+    },
+    "PflFI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACNNNGTC",
+      "size": 9
+    },
+    "PflMI": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCANNNNNTGG",
+      "size": 11
+    },
+    "PfoI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCCNGGA",
+      "size": 7
+    },
+    "PinAI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACCGGT",
+      "size": 6
+    },
+    "PkrI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCNGC",
+      "size": 5
+    },
+    "Ple19I": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGATCG",
+      "size": 6
+    },
+    "PleI": {
+      "fst3": 5,
+      "fst5": 9,
+      "is_palindromic": false,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAGTC",
+      "size": 5
+    },
+    "PluTI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCGCC",
+      "size": 6
+    },
+    "PmaCI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACGTG",
+      "size": 6
+    },
+    "PmeI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTTTAAAC",
+      "size": 8
+    },
+    "PmlI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACGTG",
+      "size": 6
+    },
+    "PpsI": {
+      "fst3": 5,
+      "fst5": 9,
+      "is_palindromic": false,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAGTC",
+      "size": 5
+    },
+    "Ppu21I": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "YACGTR",
+      "size": 6
+    },
+    "PpuMI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "RGGWCCY",
+      "size": 7
+    },
+    "PscI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACATGT",
+      "size": 6
+    },
+    "PshAI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACNNNNGTC",
+      "size": 10
+    },
+    "PshBI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ATTAAT",
+      "size": 6
+    },
+    "PsiI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TTATAA",
+      "size": 6
+    },
+    "Psp124BI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAGCTC",
+      "size": 6
+    },
+    "Psp1406I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "AACGTT",
+      "size": 6
+    },
+    "Psp5II": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "RGGWCCY",
+      "size": 7
+    },
+    "Psp6I": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCWGG",
+      "size": 5
+    },
+    "PspCI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CACGTG",
+      "size": 6
+    },
+    "PspEI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGTNACC",
+      "size": 7
+    },
+    "PspFI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCCAGC",
+      "size": 6
+    },
+    "PspGI": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCWGG",
+      "size": 5
+    },
+    "PspLI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGTACG",
+      "size": 6
+    },
+    "PspN4I": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGNNCC",
+      "size": 6
+    },
+    "PspOMI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGGCCC",
+      "size": 6
+    },
+    "PspPI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGNCC",
+      "size": 5
+    },
+    "PspPPI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "RGGWCCY",
+      "size": 7
+    },
+    "PspXI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "VCTCGAGB",
+      "size": 8
+    },
+    "PsrI": {
+      "fst3": -25,
+      "fst5": -7,
+      "is_palindromic": false,
+      "ovhg": 5,
+      "scd3": 7,
+      "scd5": 25,
+      "site": "GAACNNNNNNTAC",
+      "size": 13
+    },
+    "PstI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTGCAG",
+      "size": 6
+    },
+    "PstNI": {
+      "fst3": -6,
+      "fst5": 6,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CAGNNNCTG",
+      "size": 9
+    },
+    "PsuI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "RGATCY",
+      "size": 6
+    },
+    "PsyI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACNNNGTC",
+      "size": 9
+    },
+    "PteI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGCGC",
+      "size": 6
+    },
+    "PvuI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGATCG",
+      "size": 6
+    },
+    "PvuII": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CAGCTG",
+      "size": 6
+    },
+    "RgaI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGATCGC",
+      "size": 8
+    },
+    "RigI": {
+      "fst3": -6,
+      "fst5": 6,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCCGGCC",
+      "size": 8
+    },
+    "RruI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCGCGA",
+      "size": 6
+    },
+    "RsaI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTAC",
+      "size": 4
+    },
+    "RsaNI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTAC",
+      "size": 4
+    },
+    "RseI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CAYNNNNRTG",
+      "size": 10
+    },
+    "Rsr2I": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGGWCCG",
+      "size": 7
+    },
+    "RsrII": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGGWCCG",
+      "size": 7
+    },
+    "SacI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAGCTC",
+      "size": 6
+    },
+    "SacII": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCGCGG",
+      "size": 6
+    },
+    "SalI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTCGAC",
+      "size": 6
+    },
+    "SapI": {
+      "fst3": 4,
+      "fst5": 8,
+      "is_palindromic": false,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCTCTTC",
+      "size": 7
+    },
+    "SaqAI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "TTAA",
+      "size": 4
+    },
+    "SatI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCNGC",
+      "size": 5
+    },
+    "Sau3AI": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GATC",
+      "size": 4
+    },
+    "Sau96I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGNCC",
+      "size": 5
+    },
+    "SbfI": {
+      "fst3": -6,
+      "fst5": 6,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTGCAGG",
+      "size": 8
+    },
+    "ScaI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "AGTACT",
+      "size": 6
+    },
+    "SchI": {
+      "fst3": 5,
+      "fst5": 10,
+      "is_palindromic": false,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAGTC",
+      "size": 5
+    },
+    "ScrFI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCNGG",
+      "size": 5
+    },
+    "SdaI": {
+      "fst3": -6,
+      "fst5": 6,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTGCAGG",
+      "size": 8
+    },
+    "SduI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GDGCHC",
+      "size": 6
+    },
+    "SetI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ASST",
+      "size": 4
+    },
+    "SexAI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACCWGGT",
+      "size": 7
+    },
+    "SfaAI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGATCGC",
+      "size": 8
+    },
+    "SfaNI": {
+      "fst3": 9,
+      "fst5": 10,
+      "is_palindromic": false,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCATC",
+      "size": 5
+    },
+    "SfcI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTRYAG",
+      "size": 6
+    },
+    "SfiI": {
+      "fst3": -8,
+      "fst5": 8,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCCNNNNNGGCC",
+      "size": 13
+    },
+    "SfoI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCGCC",
+      "size": 6
+    },
+    "Sfr274I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTCGAG",
+      "size": 6
+    },
+    "Sfr303I": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCGCGG",
+      "size": 6
+    },
+    "SfuI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "TTCGAA",
+      "size": 6
+    },
+    "SgeI": {
+      "fst3": 13,
+      "fst5": 13,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CNNG",
+      "size": 4
+    },
+    "SgfI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCGATCGC",
+      "size": 8
+    },
+    "SgrAI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CRCCGGYG",
+      "size": 8
+    },
+    "SgrBI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCGCGG",
+      "size": 6
+    },
+    "SgrDI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CGTCGACG",
+      "size": 8
+    },
+    "SgsI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCGCGCC",
+      "size": 8
+    },
+    "SinI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGWCC",
+      "size": 5
+    },
+    "SlaI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTCGAG",
+      "size": 6
+    },
+    "SmaI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCCGGG",
+      "size": 6
+    },
+    "SmiI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "ATTTAAAT",
+      "size": 8
+    },
+    "SmiMI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "CAYNNNNRTG",
+      "size": 10
+    },
+    "SmlI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTYRAG",
+      "size": 6
+    },
+    "SmoI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTYRAG",
+      "size": 6
+    },
+    "SnaBI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "TACGTA",
+      "size": 6
+    },
+    "SpeI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACTAGT",
+      "size": 6
+    },
+    "SphI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCATGC",
+      "size": 6
+    },
+    "SrfI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCCCGGGC",
+      "size": 8
+    },
+    "Sse8387I": {
+      "fst3": -6,
+      "fst5": 6,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTGCAGG",
+      "size": 8
+    },
+    "Sse9I": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "AATT",
+      "size": 4
+    },
+    "SseBI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "AGGCCT",
+      "size": 6
+    },
+    "SsiI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": false,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCGC",
+      "size": 4
+    },
+    "SspDI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGCGCC",
+      "size": 6
+    },
+    "SspI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "AATATT",
+      "size": 6
+    },
+    "SspMI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTAG",
+      "size": 4
+    },
+    "SstI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAGCTC",
+      "size": 6
+    },
+    "StuI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "AGGCCT",
+      "size": 6
+    },
+    "StyD4I": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCNGG",
+      "size": 5
+    },
+    "StyI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCWWGG",
+      "size": 6
+    },
+    "SwaI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "ATTTAAAT",
+      "size": 8
+    },
+    "TaaI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACNGT",
+      "size": 5
+    },
+    "TaiI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACGT",
+      "size": 4
+    },
+    "TaqI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCGA",
+      "size": 4
+    },
+    "TaqII": {
+      "fst3": 9,
+      "fst5": 17,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACCGA",
+      "size": 6
+    },
+    "TasI": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "AATT",
+      "size": 4
+    },
+    "TatI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "WGTACW",
+      "size": 6
+    },
+    "TauI": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCSGC",
+      "size": 5
+    },
+    "TfiI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAWTC",
+      "size": 5
+    },
+    "Tru1I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "TTAA",
+      "size": 4
+    },
+    "Tru9I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "TTAA",
+      "size": 4
+    },
+    "TscAI": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 10,
+      "scd3": null,
+      "scd5": null,
+      "site": "CASTG",
+      "size": 5
+    },
+    "TseFI": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTSAC",
+      "size": 5
+    },
+    "TseI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GCWGC",
+      "size": 5
+    },
+    "Tsp45I": {
+      "fst3": 0,
+      "fst5": 0,
+      "is_palindromic": true,
+      "ovhg": -5,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTSAC",
+      "size": 5
+    },
+    "TspDTI": {
+      "fst3": 9,
+      "fst5": 16,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ATGAA",
+      "size": 5
+    },
+    "TspGWI": {
+      "fst3": 9,
+      "fst5": 16,
+      "is_palindromic": false,
+      "ovhg": 2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ACGGA",
+      "size": 5
+    },
+    "TspMI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCCGGG",
+      "size": 6
+    },
+    "TspRI": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 10,
+      "scd3": null,
+      "scd5": null,
+      "site": "CASTG",
+      "size": 5
+    },
+    "Tth111I": {
+      "fst3": -4,
+      "fst5": 4,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACNNNGTC",
+      "size": 9
+    },
+    "Van91I": {
+      "fst3": -7,
+      "fst5": 7,
+      "is_palindromic": true,
+      "ovhg": 3,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCANNNNNTGG",
+      "size": 11
+    },
+    "Vha464I": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTTAAG",
+      "size": 6
+    },
+    "VneI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTGCAC",
+      "size": 6
+    },
+    "VpaK11BI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -3,
+      "scd3": null,
+      "scd5": null,
+      "site": "GGWCC",
+      "size": 5
+    },
+    "VspI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "ATTAAT",
+      "size": 6
+    },
+    "XagI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": -1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTNNNNNAGG",
+      "size": 11
+    },
+    "XapI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "RAATTY",
+      "size": 6
+    },
+    "XbaI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "TCTAGA",
+      "size": 6
+    },
+    "XceI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "RCATGY",
+      "size": 6
+    },
+    "XcmI": {
+      "fst3": -8,
+      "fst5": 8,
+      "is_palindromic": true,
+      "ovhg": 1,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCANNNNNNNNNTGG",
+      "size": 15
+    },
+    "XhoI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTCGAG",
+      "size": 6
+    },
+    "XmaI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCCGGG",
+      "size": 6
+    },
+    "XmaJI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -4,
+      "scd3": null,
+      "scd5": null,
+      "site": "CCTAGG",
+      "size": 6
+    },
+    "XmiI": {
+      "fst3": -2,
+      "fst5": 2,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "GTMKAC",
+      "size": 6
+    },
+    "XmnI": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GAANNNNTTC",
+      "size": 10
+    },
+    "XspI": {
+      "fst3": -1,
+      "fst5": 1,
+      "is_palindromic": true,
+      "ovhg": -2,
+      "scd3": null,
+      "scd5": null,
+      "site": "CTAG",
+      "size": 4
+    },
+    "ZraI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "GACGTC",
+      "size": 6
+    },
+    "ZrmI": {
+      "fst3": -3,
+      "fst5": 3,
+      "is_palindromic": true,
+      "ovhg": 0,
+      "scd3": null,
+      "scd5": null,
+      "site": "AGTACT",
+      "size": 6
+    },
+    "Zsp2I": {
+      "fst3": -5,
+      "fst5": 5,
+      "is_palindromic": true,
+      "ovhg": 4,
+      "scd3": null,
+      "scd5": null,
+      "site": "ATGCAT",
+      "size": 6
+    }
+  },
+  "metadata": {
+    "biopython_version": "1.88",
+    "citation": "Roberts RJ, Vincze T, Posfai J, Macelis D. REBASE: a database for DNA restriction and modification: enzymes, genes and genomes. Nucleic Acids Research, 2023; 51(D1):D629-D630. https://rebase.neb.com",
+    "enzyme_count": 623,
+    "source": "REBASE via Bio.Restriction.CommOnly",
+    "unique_site_count": 234
+  }
+}
